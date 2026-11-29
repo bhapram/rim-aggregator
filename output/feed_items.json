@@ -1,13 +1,19 @@
 {
- "generated_at": "2026-11-28T23:12:38.516993+00:00",
+ "generated_at": "2026-11-29T03:52:46.083323+00:00",
  "window_hours": 30,
  "keyword_filter": true,
  "feeds_total": 491,
- "feeds_ok": 284,
- "feeds_failed": 207,
- "feeds_recovered": 8,
+ "feeds_ok": 280,
+ "feeds_failed": 211,
+ "feeds_recovered": 7,
  "item_count": 600,
  "recovered_feeds": [
+  {
+   "source": "Goteborgs-Posten",
+   "country": "Sweden",
+   "old_url": "https://www.gp.se/rss",
+   "new_url": "https://feeds.acast.com/public/shows/6436473f45d98d00115c64d0"
+  },
   {
    "source": "Lietuvos Rytas",
    "country": "Lithuania",
@@ -27,12 +33,6 @@
    "new_url": "https://www.zdg.md/feed/"
   },
   {
-   "source": "Antena M",
-   "country": "Montenegro",
-   "old_url": "https://antenam.net/rss",
-   "new_url": "https://rss.antenam.net/"
-  },
-  {
    "source": "Il Sole 24 Ore",
    "country": "Italy",
    "old_url": "https://www.ilsole24ore.com/rss",
@@ -45,12 +45,6 @@
    "new_url": "https://www.kosovapress.com/feed/"
   },
   {
-   "source": "Radar News",
-   "country": "Sudan",
-   "old_url": "https://radarnews.net/feed/",
-   "new_url": "https://radar.news/feed/"
-  },
-  {
    "source": "Sabq",
    "country": "Saudi Arabia",
    "old_url": "https://sabq.org/rss",
@@ -59,19 +53,19 @@
  ],
  "failures": [
   {
-   "source": "Eesti Paevaleht",
-   "url": "https://epl.delfi.ee/rss",
+   "source": "Yle",
+   "url": "https://yle.fi/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Helsingin Sanomat",
+   "url": "https://www.hs.fi/rss",
    "reason": "no entries / not a feed"
   },
   {
    "source": "Aftonbladet",
    "url": "https://www.aftonbladet.se/rss.xml",
    "reason": "HTTP 404"
-  },
-  {
-   "source": "Yle",
-   "url": "https://yle.fi/rss",
-   "reason": "no entries / not a feed"
   },
   {
    "source": "Ilta-Sanomat",
@@ -84,9 +78,34 @@
    "reason": "HTTP 202"
   },
   {
+   "source": "Delfi",
+   "url": "https://www.delfi.ee/rss",
+   "reason": "HTTP 404"
+  },
+  {
    "source": "Jornal de Noticias",
    "url": "https://www.jn.pt/rss",
    "reason": "HTTP 403"
+  },
+  {
+   "source": "Diario de Noticias",
+   "url": "https://www.dn.pt/feed/",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "DR",
+   "url": "https://www.dr.dk/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "RTE Brainstorm",
+   "url": "https://www.rte.ie/brainstorm/rss/",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Ekstra Bladet",
+   "url": "https://ekstrabladet.dk/rss",
+   "reason": "HTTP 404"
   },
   {
    "source": "Svenska Dagbladet",
@@ -94,18 +113,23 @@
    "reason": "HTTP 404"
   },
   {
-   "source": "Helsingin Sanomat",
-   "url": "https://www.hs.fi/rss",
+   "source": "Eesti Paevaleht",
+   "url": "https://epl.delfi.ee/rss",
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Delfi",
-   "url": "https://www.delfi.ee/rss",
+   "source": "Expresso",
+   "url": "https://expresso.pt/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Eesti Ekspress",
+   "url": "https://ekspress.delfi.ee/rss",
    "reason": "HTTP 404"
   },
   {
-   "source": "DR",
-   "url": "https://www.dr.dk/rss",
+   "source": "Berlingske",
+   "url": "https://www.berlingske.dk/rss",
    "reason": "HTTP 404"
   },
   {
@@ -114,14 +138,9 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "RTE Brainstorm",
-   "url": "https://www.rte.ie/brainstorm/rss/",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Eesti Ekspress",
-   "url": "https://ekspress.delfi.ee/rss",
-   "reason": "HTTP 404"
+   "source": "NZZ",
+   "url": "https://www.nzz.ch/rss",
+   "reason": "no entries / not a feed"
   },
   {
    "source": "SIC Noticias",
@@ -129,23 +148,13 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Expresso",
-   "url": "https://expresso.pt/rss",
+   "source": "RND",
+   "url": "https://www.rnd.de/rss",
    "reason": "HTTP 403"
   },
   {
-   "source": "Ekstra Bladet",
-   "url": "https://ekstrabladet.dk/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "NZZ",
-   "url": "https://www.nzz.ch/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Berlingske",
-   "url": "https://www.berlingske.dk/rss",
+   "source": "Tages-Anzeiger",
+   "url": "https://www.tagesanzeiger.ch/rss",
    "reason": "HTTP 404"
   },
   {
@@ -154,29 +163,14 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "RND",
-   "url": "https://www.rnd.de/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "TV2",
-   "url": "https://tv2.dk/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Tages-Anzeiger",
-   "url": "https://www.tagesanzeiger.ch/rss",
-   "reason": "HTTP 404"
-  },
-  {
    "source": "Aamulehti",
    "url": "https://www.aamulehti.fi/rss",
    "reason": "HTTP 404"
   },
   {
-   "source": "Dagens Naeringsliv",
-   "url": "https://www.dn.no/rss",
-   "reason": "no entries / not a feed"
+   "source": "TV2",
+   "url": "https://tv2.dk/rss",
+   "reason": "HTTP 404"
   },
   {
    "source": "Politiken",
@@ -189,54 +183,14 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "RUV",
-   "url": "https://www.ruv.is/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk/rss",
-   "reason": "HTTP 403"
-  },
-  {
    "source": "Le Soir",
    "url": "https://www.lesoir.be/rss",
    "reason": "HTTP 403"
   },
   {
-   "source": "Publico",
-   "url": "https://www.publico.pt/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Reuters UK",
-   "url": "https://www.reuters.com/places/uk/rss",
-   "reason": "HTTP 401"
-  },
-  {
-   "source": "L'Echo",
-   "url": "https://www.lecho.be/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Wales Online",
-   "url": "https://www.walesonline.co.uk/rss",
-   "reason": "HTTP 202"
-  },
-  {
-   "source": "The Economist",
-   "url": "https://www.economist.com/the-world-this-week/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Die Welt",
-   "url": "https://www.welt.de/feeds.rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Berliner Zeitung",
-   "url": "https://www.berliner-zeitung.de/feed/",
-   "reason": "HTTP 404"
+   "source": "RUV",
+   "url": "https://www.ruv.is/rss",
+   "reason": "no entries / not a feed"
   },
   {
    "source": "Focus",
@@ -244,14 +198,59 @@
    "reason": "HTTP 404"
   },
   {
+   "source": "Die Welt",
+   "url": "https://www.welt.de/feeds.rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/uk/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Reuters UK",
+   "url": "https://www.reuters.com/places/uk/rss",
+   "reason": "HTTP 401"
+  },
+  {
+   "source": "Berliner Zeitung",
+   "url": "https://www.berliner-zeitung.de/feed/",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Publico",
+   "url": "https://www.publico.pt/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Wales Online",
+   "url": "https://www.walesonline.co.uk/rss",
+   "reason": "HTTP 202"
+  },
+  {
+   "source": "L'Echo",
+   "url": "https://www.lecho.be/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "The Economist",
+   "url": "https://www.economist.com/the-world-this-week/rss",
+   "reason": "HTTP 403"
+  },
+  {
    "source": "Le Quotidien",
    "url": "https://lequotidien.lu/rss",
    "reason": "HTTP 404"
   },
   {
-   "source": "Handelsblatt",
-   "url": "https://www.handelsblatt.com/rss",
+   "source": "El Confidencial",
+   "url": "https://rss.elconfidencial.com/espana/",
    "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Volksblatt",
+   "url": "https://www.volksblatt.li/rss",
+   "reason": "HTTPSConnectionPool(host='www.volksblatt.li', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLCert"
   },
   {
    "source": "Kauno Diena",
@@ -274,14 +273,9 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Balsas",
-   "url": "https://www.balsas.lt/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Volksblatt",
-   "url": "https://www.volksblatt.li/rss",
-   "reason": "HTTPSConnectionPool(host='www.volksblatt.li', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLCert"
+   "source": "Le Point",
+   "url": "https://www.lepoint.fr/rss",
+   "reason": "HTTP 403"
   },
   {
    "source": "Liberation",
@@ -289,19 +283,14 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Le Point",
-   "url": "https://www.lepoint.fr/rss",
-   "reason": "HTTP 403"
+   "source": "Dagens Naeringsliv",
+   "url": "https://www.dn.no/rss",
+   "reason": "no entries / not a feed"
   },
   {
    "source": "El Periodico",
    "url": "https://www.elperiodico.com/rss",
    "reason": "HTTP 404"
-  },
-  {
-   "source": "BFM TV",
-   "url": "https://www.bfmtv.com/rss",
-   "reason": "no entries / not a feed"
   },
   {
    "source": "AllAfrica",
@@ -314,9 +303,9 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Deschide",
-   "url": "https://krjjgzewhghcdzckcjmb.supabase.co/functions/v1/rss",
-   "reason": "HTTPSConnectionPool(host='krjjgzewhghcdzckcjmb.supabase.co', port=443): Max retries exceeded with url: /functions/v1/rss"
+   "source": "BFM TV",
+   "url": "https://www.bfmtv.com/rss",
+   "reason": "no entries / not a feed"
   },
   {
    "source": "Le Parisien",
@@ -324,53 +313,13 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Le Figaro",
-   "url": "https://www.lefigaro.fr/rss",
-   "reason": "no entries / not a feed"
+   "source": "Deschide",
+   "url": "https://krjjgzewhghcdzckcjmb.supabase.co/functions/v1/rss",
+   "reason": "HTTPSConnectionPool(host='krjjgzewhghcdzckcjmb.supabase.co', port=443): Max retries exceeded with url: /functions/v1/rss"
   },
   {
    "source": "Wprost",
    "url": "https://www.wprost.pl/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Fin24",
-   "url": "https://www.fin24.com/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "NewsMaker",
-   "url": "https://newsmaker.md/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Hospodarske Noviny",
-   "url": "https://www.hnonline.sk/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Sloboden Pecat",
-   "url": "https://slobodenpecat.mk/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "PAP",
-   "url": "https://www.pap.pl/rss.xml",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "La Repubblica",
-   "url": "https://www.repubblica.it/rss/homepage/rss2.0.xml",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Onet",
-   "url": "https://www.onet.pl/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "La Stampa",
-   "url": "https://www.lastampa.it/rss",
    "reason": "HTTP 403"
   },
   {
@@ -384,8 +333,53 @@
    "reason": "HTTP 404"
   },
   {
+   "source": "NewsMaker",
+   "url": "https://newsmaker.md/rss",
+   "reason": "HTTP 403"
+  },
+  {
    "source": "Frettabladid",
    "url": "https://www.frettabladid.is/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Hospodarske Noviny",
+   "url": "https://www.hnonline.sk/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Onet",
+   "url": "https://www.onet.pl/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Le Figaro",
+   "url": "https://www.lefigaro.fr/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "PAP",
+   "url": "https://www.pap.pl/rss.xml",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Balsas",
+   "url": "https://www.balsas.lt/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Fin24",
+   "url": "https://www.fin24.com/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Sloboden Pecat",
+   "url": "https://slobodenpecat.mk/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/rss",
    "reason": "no entries / not a feed"
   },
   {
@@ -394,19 +388,9 @@
    "reason": "HTTP 404"
   },
   {
-   "source": "Cdm.me",
-   "url": "https://www.cdm.me/rss",
-   "reason": "HTTP 403"
-  },
-  {
    "source": "Business Day",
    "url": "https://www.businesslive.co.za/rss",
    "reason": "HTTP 404"
-  },
-  {
-   "source": "RTV Slovenija",
-   "url": "https://www.rtvslo.si/rss",
-   "reason": "no entries / not a feed"
   },
   {
    "source": "LB.ua",
@@ -414,24 +398,49 @@
    "reason": "HTTP 403"
   },
   {
+   "source": "RTV Slovenija",
+   "url": "https://www.rtvslo.si/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Cdm.me",
+   "url": "https://www.cdm.me/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Narodni",
+   "url": "https://narodni.hr/rss",
+   "reason": "HTTP 415"
+  },
+  {
    "source": "Malta Independent",
    "url": "https://www.independent.com.mt/newsfeed",
    "reason": "HTTP 403"
   },
   {
-   "source": "TOP Channel",
-   "url": "https://www.top-channel.tv/feed/",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Finance",
-   "url": "https://www.finance.si/rss",
+   "source": "Antena M",
+   "url": "https://antenam.net/rss",
    "reason": "HTTP 404"
   },
   {
    "source": "Qatar Tribune",
    "url": "https://www.qatar-tribune.com/rss",
    "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Gulf Times",
+   "url": "https://www.gulf-times.com/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Al-Arab",
+   "url": "https://www.al-arab.com/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "TOP Channel",
+   "url": "https://www.top-channel.tv/feed/",
+   "reason": "HTTP 403"
   },
   {
    "source": "Gazeta Panorama",
@@ -444,18 +453,13 @@
    "reason": "no entries / not a feed"
   },
   {
+   "source": "TVM",
+   "url": "https://www.tvm.com.mt/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
    "source": "Klix",
    "url": "https://www.klix.ba/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Al-Arab",
-   "url": "https://www.al-arab.com/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "CNA",
-   "url": "https://cna.al/feed/",
    "reason": "HTTP 403"
   },
   {
@@ -464,18 +468,18 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "ANA",
-   "url": "https://www.ana.ad/rss/",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "El Periodic",
-   "url": "https://www.elperiodic.ad/rss/",
-   "reason": "HTTPSConnectionPool(host='www.elperiodic.ad', port=443): Max retries exceeded with url: /rss/ (Caused by SSLError(SSLCer"
+   "source": "Finance",
+   "url": "https://www.finance.si/rss",
+   "reason": "HTTP 404"
   },
   {
    "source": "Kathimerini",
    "url": "https://www.kathimerini.gr/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "CNA",
+   "url": "https://cna.al/feed/",
    "reason": "HTTP 403"
   },
   {
@@ -484,19 +488,14 @@
    "reason": "HTTP 403"
   },
   {
+   "source": "El Periodic",
+   "url": "https://www.elperiodic.ad/rss/",
+   "reason": "HTTPSConnectionPool(host='www.elperiodic.ad', port=443): Max retries exceeded with url: /rss/ (Caused by SSLError(SSLCer"
+  },
+  {
    "source": "The Times of Israel",
    "url": "https://www.timesofisrael.com/feed/",
    "reason": "HTTP 403"
-  },
-  {
-   "source": "Dnevne Novine",
-   "url": "https://www.dnevne.me/rss",
-   "reason": "HTTPSConnectionPool(host='ww38.dnevne.me', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutError"
-  },
-  {
-   "source": "Qatar News Agency",
-   "url": "https://www.qna.org.qa/rss",
-   "reason": "HTTP 404"
   },
   {
    "source": "The Jerusalem Post",
@@ -509,13 +508,23 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Narodni",
-   "url": "https://narodni.hr/rss",
+   "source": "Arutz Sheva",
+   "url": "https://www.inn.co.il/Rss.aspx?act=.1",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Qatar News Agency",
+   "url": "https://www.qna.org.qa/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "ANA",
+   "url": "https://www.ana.ad/rss/",
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Arutz Sheva",
-   "url": "https://www.inn.co.il/Rss.aspx?act=.1",
+   "source": "1TV",
+   "url": "https://1tv.ge/rss",
    "reason": "HTTP 403"
   },
   {
@@ -524,34 +533,19 @@
    "reason": "HTTP 404"
   },
   {
-   "source": "1TV",
-   "url": "https://1tv.ge/rss",
-   "reason": "HTTP 403"
+   "source": "Channel 12",
+   "url": "https://12tv.co.il/rss",
+   "reason": "HTTPSConnectionPool(host='12tv.co.il', port=443): Max retries exceeded with url: /rss (Caused by NewConnectionError(\"HTT"
   },
   {
-   "source": "TVM",
-   "url": "https://www.tvm.com.mt/rss",
+   "source": "The Standard",
+   "url": "https://www.standardmedia.co.ke/rss",
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Blic",
-   "url": "https://www.blic.rs/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Rustavi 2",
-   "url": "https://rustavi2.com/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Business Daily",
-   "url": "https://www.businessdaily.co.ke/rss",
-   "reason": "HTTPSConnectionPool(host='www.businessdaily.co.ke', port=443): Max retries exceeded with url: /rss (Caused by NameResolu"
-  },
-  {
-   "source": "Hibapress",
-   "url": "https://www.hibapress.com/rss",
-   "reason": "HTTP 403"
+   "source": "AllAfrica",
+   "url": "https://allafrica.com/rss/all",
+   "reason": "HTTP 404"
   },
   {
    "source": "Ynet",
@@ -559,9 +553,19 @@
    "reason": "HTTP 404"
   },
   {
+   "source": "Hibapress",
+   "url": "https://www.hibapress.com/rss",
+   "reason": "HTTP 403"
+  },
+  {
    "source": "L'Economiste",
    "url": "https://www.leconomiste.com/rss",
    "reason": "HTTP 403"
+  },
+  {
+   "source": "AllAfrica",
+   "url": "https://allafrica.com/rss/all",
+   "reason": "HTTP 404"
   },
   {
    "source": "Almassa",
@@ -569,8 +573,8 @@
    "reason": "HTTPSConnectionPool(host='www.almassa.ma', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionError"
   },
   {
-   "source": "The Standard",
-   "url": "https://www.standardmedia.co.ke/rss",
+   "source": "Blic",
+   "url": "https://www.blic.rs/rss",
    "reason": "no entries / not a feed"
   },
   {
@@ -579,53 +583,23 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Channel 12",
-   "url": "https://12tv.co.il/rss",
-   "reason": "HTTPSConnectionPool(host='12tv.co.il', port=443): Max retries exceeded with url: /rss (Caused by NewConnectionError(\"HTT"
+   "source": "Business Daily",
+   "url": "https://www.businessdaily.co.ke/rss",
+   "reason": "HTTPSConnectionPool(host='www.businessdaily.co.ke', port=443): Max retries exceeded with url: /rss (Caused by NameResolu"
   },
   {
-   "source": "The Cable",
-   "url": "https://www.thecable.ng/feed",
-   "reason": "HTTP 403"
+   "source": "AllAfrica",
+   "url": "https://allafrica.com/rss/all",
+   "reason": "HTTP 404"
   },
   {
-   "source": "The Guardian Nigeria",
-   "url": "https://guardian.ng/feed/",
-   "reason": "HTTP 403"
+   "source": "AllAfrica",
+   "url": "https://allafrica.com/rss/all",
+   "reason": "HTTP 404"
   },
   {
    "source": "Walla News",
    "url": "https://news.walla.co.il/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Kathimerini",
-   "url": "https://www.kathimerini.com.cy/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "HRT",
-   "url": "https://hrt.hr/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Al-Rai Kuwait",
-   "url": "https://www.alraimedia.com/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Al-Seyassah",
-   "url": "https://www.al-seyassah.com/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Le Buteur",
-   "url": "https://www.lebuteur.com/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Informer",
-   "url": "https://informer.rs/rss",
    "reason": "no entries / not a feed"
   },
   {
@@ -634,13 +608,18 @@
    "reason": "HTTP 404"
   },
   {
-   "source": "Tunisia News",
-   "url": "https://www.tunisien14.com/rss",
-   "reason": "HTTPSConnectionPool(host='www.tunisien14.com', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionE"
+   "source": "HRT",
+   "url": "https://hrt.hr/rss",
+   "reason": "no entries / not a feed"
   },
   {
-   "source": "Al-Jarida",
-   "url": "https://www.aljarida.com/rss",
+   "source": "The Cable",
+   "url": "https://www.thecable.ng/feed",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Al-Rai Kuwait",
+   "url": "https://www.alraimedia.com/rss",
    "reason": "no entries / not a feed"
   },
   {
@@ -649,18 +628,23 @@
    "reason": "HTTP 400"
   },
   {
-   "source": "Al-Hiwar",
-   "url": "https://www.alhiwar.net/rss",
-   "reason": "HTTP 404"
+   "source": "Dnevne Novine",
+   "url": "https://www.dnevne.me/rss",
+   "reason": "no entries / not a feed"
   },
   {
-   "source": "Al-Akhbar",
-   "url": "https://www.al-akhbar.com/rss",
+   "source": "The Guardian Nigeria",
+   "url": "https://guardian.ng/feed/",
    "reason": "HTTP 403"
   },
   {
-   "source": "Al-Qabas",
-   "url": "https://www.alqabas.com/rss",
+   "source": "Le Buteur",
+   "url": "https://www.lebuteur.com/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Al-Seyassah",
+   "url": "https://www.al-seyassah.com/rss",
    "reason": "HTTP 404"
   },
   {
@@ -669,9 +653,59 @@
    "reason": "no entries / not a feed"
   },
   {
+   "source": "Echourouk",
+   "url": "https://www.echorouk.com/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Rustavi 2",
+   "url": "https://rustavi2.com/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Tunisia News",
+   "url": "https://www.tunisien14.com/rss",
+   "reason": "HTTPSConnectionPool(host='www.tunisien14.com', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionE"
+  },
+  {
+   "source": "Kathimerini",
+   "url": "https://www.kathimerini.com.cy/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Al-Qabas",
+   "url": "https://www.alqabas.com/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Al-Jarida",
+   "url": "https://www.aljarida.com/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Informer",
+   "url": "https://informer.rs/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "AllAfrica",
+   "url": "https://allafrica.com/rss/all",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Assafir",
+   "url": "https://assafir.com/rss",
+   "reason": "HTTP 404"
+  },
+  {
    "source": "L'Orient-Le Jour",
    "url": "https://www.lorientlejour.com/rss",
    "reason": "HTTP 404"
+  },
+  {
+   "source": "Al-Akhbar",
+   "url": "https://www.al-akhbar.com/rss",
+   "reason": "HTTP 403"
   },
   {
    "source": "The Daily Star",
@@ -679,8 +713,28 @@
    "reason": "HTTP 403"
   },
   {
+   "source": "218 TV",
+   "url": "https://www.channel218.tv/rss",
+   "reason": "HTTPSConnectionPool(host='www.channel218.tv', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionEr"
+  },
+  {
    "source": "Muscat Daily",
    "url": "https://muscatdaily.com/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "MTV Lebanon",
+   "url": "https://www.mtv.com.lb/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "AllAfrica",
+   "url": "https://allafrica.com/rss/all",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Libya Al-Ahrar",
+   "url": "https://libyaalahrar.com/rss",
    "reason": "HTTP 403"
   },
   {
@@ -689,29 +743,9 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Assafir",
-   "url": "https://assafir.com/rss",
+   "source": "Al-Hiwar",
+   "url": "https://www.alhiwar.net/rss",
    "reason": "HTTP 404"
-  },
-  {
-   "source": "MTV Lebanon",
-   "url": "https://www.mtv.com.lb/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "218 TV",
-   "url": "https://www.channel218.tv/rss",
-   "reason": "HTTPSConnectionPool(host='www.channel218.tv', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionEr"
-  },
-  {
-   "source": "Echourouk",
-   "url": "https://www.echorouk.com/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Libya Al-Ahrar",
-   "url": "https://libyaalahrar.com/rss",
-   "reason": "HTTP 403"
   },
   {
    "source": "Al-Watan Oman",
@@ -724,24 +758,9 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Al-Joumhouria",
-   "url": "https://www.aljoumhouria.com/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Al-Wasat Libya",
-   "url": "https://www.alwasat.ly/rss",
-   "reason": "HTTP 404"
-  },
-  {
    "source": "Al-Masdar Online",
    "url": "https://almasdaronline.com/rss",
    "reason": "HTTP 403"
-  },
-  {
-   "source": "Yemen Post",
-   "url": "https://www.yemenpost.net/rss",
-   "reason": "HTTPSConnectionPool(host='www.yemenpost.net', port=443): Max retries exceeded with url: /rss (Caused by ProtocolError('C"
   },
   {
    "source": "Al-Thawra",
@@ -749,24 +768,44 @@
    "reason": "HTTPSConnectionPool(host='althawra-yemen.net', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionE"
   },
   {
-   "source": "Al-Rai",
-   "url": "https://www.alrai.com/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
    "source": "Al-Sahwa",
    "url": "https://alsahwa.net/rss",
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Webmanagercenter",
-   "url": "https://www.webmanagercenter.com/feed/",
-   "reason": "no entries / not a feed"
+   "source": "Yemen Post",
+   "url": "https://www.yemenpost.net/rss",
+   "reason": "HTTPSConnectionPool(host='www.yemenpost.net', port=443): Max retries exceeded with url: /rss (Caused by ProtocolError('C"
+  },
+  {
+   "source": "Al-Wasat Libya",
+   "url": "https://www.alwasat.ly/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Al-Joumhouria",
+   "url": "https://www.aljoumhouria.com/rss",
+   "reason": "HTTP 404"
   },
   {
    "source": "Al-Iraqiya",
    "url": "https://www.aliraqiya.net/rss",
-   "reason": "HTTPSConnectionPool(host='www.aliraqiya.net', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLEOFE"
+   "reason": "HTTPSConnectionPool(host='www.aliraqiya.net', port=443): Max retries exceeded with url: /rss (Caused by ProtocolError('C"
+  },
+  {
+   "source": "Al-Rai",
+   "url": "https://www.alrai.com/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Radio Dabanga",
+   "url": "https://www.dabanga.org/feed/",
+   "reason": "HTTPSConnectionPool(host='www.dabanga.org', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionEr"
+  },
+  {
+   "source": "Al-Sudani",
+   "url": "https://www.alsudani.sd/rss",
+   "reason": "HTTPSConnectionPool(host='www.alsudani.sd', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionErro"
   },
   {
    "source": "Al-Sumaria",
@@ -774,8 +813,8 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Saba News",
-   "url": "https://www.sabanews.net/rss",
+   "source": "AllAfrica",
+   "url": "https://allafrica.com/rss/all",
    "reason": "HTTP 404"
   },
   {
@@ -784,19 +823,14 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Rudaw",
-   "url": "https://www.rudaw.net/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Al-Sudani",
-   "url": "https://www.alsudani.sd/rss",
-   "reason": "HTTPSConnectionPool(host='www.alsudani.sd', port=443): Max retries exceeded with url: /rss (Caused by NameResolutionErro"
-  },
-  {
-   "source": "Quryna",
-   "url": "https://www.quryna.com/rss",
+   "source": "Radar News",
+   "url": "https://radarnews.net/feed/",
    "reason": "HTTP 404"
+  },
+  {
+   "source": "Webmanagercenter",
+   "url": "https://www.webmanagercenter.com/feed/",
+   "reason": "no entries / not a feed"
   },
   {
    "source": "Bahrain News Agency",
@@ -804,14 +838,9 @@
    "reason": "HTTP 405"
   },
   {
-   "source": "Sudan Vision",
-   "url": "https://www.sudanvisiondaily.com/feed/",
-   "reason": "HTTPSConnectionPool(host='www.sudanvisiondaily.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConn"
-  },
-  {
-   "source": "Petra News",
-   "url": "https://petra.gov.jo/rss",
-   "reason": "no entries / not a feed"
+   "source": "Saba News",
+   "url": "https://www.sabanews.net/rss",
+   "reason": "HTTP 404"
   },
   {
    "source": "Shafaq News",
@@ -824,28 +853,58 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Khabar",
-   "url": "https://khabar.kz/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
    "source": "Arab News",
    "url": "https://www.arabnews.com/rss",
    "reason": "HTTP 403"
   },
   {
-   "source": "Oman Observer",
-   "url": "https://www.omanobserver.om/rss",
+   "source": "Al-Jazirah",
+   "url": "https://www.al-jazirah.com/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/rss",
    "reason": "no entries / not a feed"
   },
   {
-   "source": "KUNA",
-   "url": "https://www.kuna.net.kw/rss",
-   "reason": "no entries / not a feed"
+   "source": "Quryna",
+   "url": "https://www.quryna.com/rss",
+   "reason": "HTTP 404"
   },
   {
    "source": "Kurdistan 24",
    "url": "https://www.kurdistan24.net/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Rudaw",
+   "url": "https://www.rudaw.net/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Maan News",
+   "url": "https://www.maannews.net/rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Petra News",
+   "url": "https://petra.gov.jo/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Sudan Vision",
+   "url": "https://www.sudanvisiondaily.com/feed/",
+   "reason": "HTTPSConnectionPool(host='www.sudanvisiondaily.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConn"
+  },
+  {
+   "source": "Khaleej Times",
+   "url": "https://www.khaleejtimes.com/api/v1/collections/top-section.rss",
+   "reason": "HTTP 403"
+  },
+  {
+   "source": "Okaz",
+   "url": "https://www.okaz.com.sa/rss",
    "reason": "no entries / not a feed"
   },
   {
@@ -854,59 +913,19 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Al-Jazirah",
-   "url": "https://www.al-jazirah.com/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Maan News",
-   "url": "https://www.maannews.net/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Oman News Agency",
-   "url": "https://omannews.gov.om/rss",
-   "reason": "HTTPSConnectionPool(host='omannews.gov.om', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLCertVe"
-  },
-  {
-   "source": "Okaz",
-   "url": "https://www.okaz.com.sa/rss",
-   "reason": "no entries / not a feed"
-  },
-  {
-   "source": "Al-Riyadh",
-   "url": "https://www.alriyadh.com/rss",
-   "reason": "HTTPSConnectionPool(host='www.alriyadh.com', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLCertV"
-  },
-  {
-   "source": "Khaleej Times",
-   "url": "https://www.khaleejtimes.com/api/v1/collections/top-section.rss",
-   "reason": "HTTP 403"
-  },
-  {
    "source": "Saudi Gazette",
    "url": "https://saudigazette.com.sa/rss",
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Gulf Times",
-   "url": "https://www.gulf-times.com/rss",
-   "reason": "HTTPSConnectionPool(host='www.gulf-times.com', port=443): Max retries exceeded with url: /rss (Caused by ReadTimeoutErro"
+   "source": "Shehab News",
+   "url": "https://shehabnews.com/rss",
+   "reason": "HTTP 415"
   },
   {
-   "source": "Al-Bayan",
-   "url": "https://www.albayan.ae/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Wafa",
-   "url": "https://wafa.ps/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Corriere del Ticino",
-   "url": "https://www.corriere.ch/rss",
-   "reason": "HTTPSConnectionPool(host='www.corriere.ch', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutErro"
+   "source": "Al-Riyadh",
+   "url": "https://www.alriyadh.com/rss",
+   "reason": "HTTPSConnectionPool(host='www.alriyadh.com', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLCertV"
   },
   {
    "source": "Zawya",
@@ -919,24 +938,19 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Al-Ahram",
-   "url": "https://www.ahram.org.eg/rss",
-   "reason": "HTTP 403"
-  },
-  {
-   "source": "Palestine Chronicle",
-   "url": "https://palestinechronicle.com/feed/",
-   "reason": "HTTPSConnectionPool(host='palestinechronicle.com', port=443): Max retries exceeded with url: /feed/ (Caused by ResponseE"
-  },
-  {
    "source": "Al-Masry Al-Youm",
    "url": "https://www.almasryalyoum.com/rss",
    "reason": "no entries / not a feed"
   },
   {
-   "source": "The National",
-   "url": "https://www.thenationalnews.com/rss",
+   "source": "Al-Bayan",
+   "url": "https://www.albayan.ae/rss",
    "reason": "HTTP 404"
+  },
+  {
+   "source": "Al-Ahram",
+   "url": "https://www.ahram.org.eg/rss",
+   "reason": "HTTP 403"
   },
   {
    "source": "Al-Bawaba",
@@ -944,8 +958,18 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Emarat Al Youm",
-   "url": "https://www.emaratalyoum.com/rss",
+   "source": "Watani",
+   "url": "https://www.watanionline.com/feed/",
+   "reason": "HTTP 200"
+  },
+  {
+   "source": "AllAfrica",
+   "url": "https://allafrica.com/rss/all",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "Youm7",
+   "url": "https://www.youm7.com/rss",
    "reason": "HTTP 404"
   },
   {
@@ -954,18 +978,13 @@
    "reason": "no entries / not a feed"
   },
   {
-   "source": "Daily Sabah",
-   "url": "https://www.dailysabah.com/rss",
-   "reason": "no entries / not a feed"
+   "source": "Wafa",
+   "url": "https://wafa.ps/rss",
+   "reason": "HTTP 404"
   },
   {
-   "source": "Watani",
-   "url": "https://www.watanionline.com/feed/",
-   "reason": "HTTP 200"
-  },
-  {
-   "source": "Youm7",
-   "url": "https://www.youm7.com/rss",
+   "source": "Cairo 24",
+   "url": "https://www.cairo24.com/rss",
    "reason": "HTTP 404"
   },
   {
@@ -979,9 +998,9 @@
    "reason": "HTTPSConnectionPool(host='www.tasnimnews.com', port=443): Max retries exceeded with url: /fa/rss/feed/0/8/0/ (Caused by "
   },
   {
-   "source": "Hurriyet",
-   "url": "https://www.hurriyet.com.tr/rss",
-   "reason": "no entries / not a feed"
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/rss",
+   "reason": "HTTP 404"
   },
   {
    "source": "Press TV",
@@ -994,14 +1013,9 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "Cairo 24",
-   "url": "https://www.cairo24.com/rss",
-   "reason": "HTTP 404"
-  },
-  {
-   "source": "Ammon News",
-   "url": "https://www.ammonnews.net/rss",
-   "reason": "no entries / not a feed"
+   "source": "Palestine Chronicle",
+   "url": "https://palestinechronicle.com/feed/",
+   "reason": "HTTPSConnectionPool(host='palestinechronicle.com', port=443): Max retries exceeded with url: /feed/ (Caused by ResponseE"
   },
   {
    "source": "Enab Baladi",
@@ -1009,23 +1023,23 @@
    "reason": "HTTP 403"
   },
   {
-   "source": "RBK",
-   "url": "https://www.rbc.ru/newsfeed.rss",
+   "source": "Emarat Al Youm",
+   "url": "https://www.emaratalyoum.com/rss",
    "reason": "HTTP 404"
   },
   {
    "source": "Orient News",
    "url": "https://orientnews.net/rss",
-   "reason": "HTTPSConnectionPool(host='orientnews.net', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLEOFErro"
+   "reason": "HTTPSConnectionPool(host='orientnews.net', port=443): Max retries exceeded with url: /rss (Caused by ProtocolError('Conn"
   },
   {
-   "source": "Oman Daily",
-   "url": "https://omandaily.om/rss",
-   "reason": "no entries / not a feed"
+   "source": "Syria Direct",
+   "url": "https://syriadirect.org/feed/",
+   "reason": "HTTP 415"
   },
   {
-   "source": "Gazeta.ru",
-   "url": "https://www.gazeta.ru/rss",
+   "source": "RBK",
+   "url": "https://www.rbc.ru/newsfeed.rss",
    "reason": "HTTP 404"
   },
   {
@@ -1034,9 +1048,34 @@
    "reason": "HTTPSConnectionPool(host='www.alalam.ir', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLCertVeri"
   },
   {
-   "source": "Radio Dabanga",
-   "url": "https://www.dabanga.org/feed/",
-   "reason": "HTTPSConnectionPool(host='www.dabanga.org', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionEr"
+   "source": "Al-Ittihad",
+   "url": "https://www.alittihad.ae/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Gazeta.ru",
+   "url": "https://www.gazeta.ru/rss",
+   "reason": "HTTP 404"
+  },
+  {
+   "source": "KUNA",
+   "url": "https://www.kuna.net.kw/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Oman News Agency",
+   "url": "https://omannews.gov.om/rss",
+   "reason": "HTTPSConnectionPool(host='omannews.gov.om', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLCertVe"
+  },
+  {
+   "source": "Khabar",
+   "url": "https://khabar.kz/rss",
+   "reason": "no entries / not a feed"
+  },
+  {
+   "source": "Hurriyet",
+   "url": "https://www.hurriyet.com.tr/rss",
+   "reason": "no entries / not a feed"
   },
   {
    "source": "Fars News",
@@ -1044,57 +1083,635 @@
    "reason": "HTTPSConnectionPool(host='www.farsnews.ir', port=443): Max retries exceeded with url: /rss (Caused by SSLError(SSLCertVe"
   },
   {
-   "source": "Al-Ittihad",
-   "url": "https://www.alittihad.ae/rss",
-   "reason": "no entries / not a feed"
+   "source": "Ammon News",
+   "url": "https://www.ammonnews.net/rss",
+   "reason": "Exceeded 30 redirects."
   },
   {
-   "source": "AllAfrica",
-   "url": "https://allafrica.com/rss/all",
-   "reason": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /rss/all (Caused by ConnectTimeoutEr"
+   "source": "Corriere del Ticino",
+   "url": "https://www.corriere.ch/rss",
+   "reason": "HTTPSConnectionPool(host='www.corriere.ch', port=443): Max retries exceeded with url: /rss (Caused by ConnectTimeoutErro"
   },
   {
-   "source": "AllAfrica",
-   "url": "https://allafrica.com/rss/all",
-   "reason": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /rss/all (Caused by ConnectTimeoutEr"
+   "source": "Oman Observer",
+   "url": "https://www.omanobserver.om/rss",
+   "reason": "HTTPSConnectionPool(host='www.omanobserver.om', port=443): Read timed out."
   },
   {
-   "source": "AllAfrica",
-   "url": "https://allafrica.com/rss/all",
-   "reason": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /rss/all (Caused by ConnectTimeoutEr"
-  },
-  {
-   "source": "AllAfrica",
-   "url": "https://allafrica.com/rss/all",
-   "reason": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /rss/all (Caused by ConnectTimeoutEr"
-  },
-  {
-   "source": "AllAfrica",
-   "url": "https://allafrica.com/rss/all",
-   "reason": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /rss/all (Caused by ConnectTimeoutEr"
-  },
-  {
-   "source": "AllAfrica",
-   "url": "https://allafrica.com/rss/all",
-   "reason": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /rss/all (Caused by ConnectTimeoutEr"
-  },
-  {
-   "source": "AllAfrica",
-   "url": "https://allafrica.com/rss/all",
-   "reason": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /rss/all (Caused by ConnectTimeoutEr"
+   "source": "Oman Daily",
+   "url": "https://omandaily.om/rss",
+   "reason": "HTTPSConnectionPool(host='omandaily.om', port=443): Max retries exceeded with url: /rss (Caused by ReadTimeoutError(\"HTT"
   },
   {
    "source": "Elsevier",
    "url": "https://www.elsevierweekblad.nl/rss",
    "reason": "HTTPSConnectionPool(host='www.elsevierweekblad.nl', port=443): Max retries exceeded with url: /rss (Caused by ConnectTim"
-  },
-  {
-   "source": "AllAfrica",
-   "url": "https://allafrica.com/rss/all",
-   "reason": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /rss/all (Caused by ConnectTimeoutEr"
   }
  ],
  "items": [
+  {
+   "source": "n-tv",
+   "country": "Germany",
+   "tier": "2",
+   "title": "Spuren führen auch nach Russland: Dobrindt: Deutschland \"Tag und Nacht\" Ziel von Sabotage-Attacken",
+   "link": "https://www.n-tv.de/politik/Dobrindt-Deutschland-Tag-und-Nacht-Ziel-von-Sabotage-Attacken-id31589874.html",
+   "published": "2026-11-29T03:41:10+00:00",
+   "summary": "Innenminister Dobrindt warnt vor einer Zunahme hybrider Angriffe auf Deutschlands Bahnnetz und Energieversorgung. Auch das Nachbarland Polen gerät immer stärker ins Visier. Dort gibt es offenbar Hinweise auf russische Drahtzieher."
+  },
+  {
+   "source": "Veto Gate",
+   "country": "Egypt",
+   "tier": "4",
+   "title": "بعد اختراق بينانس، تشانج بينج يحذر من استمرار الهجمات السيبرانية خلال 12 شهرًا",
+   "link": "https://www.vetogate.com/5780445",
+   "published": "2026-11-29T03:38:16+00:00",
+   "summary": "انتقد تشانج بينج تشاو المؤسس المشارك والرئيس التنفيذي السابق لمنصة بينانس أكبر منصة للعملات المشفرة في العالم، الإدارة العليا للمنصة بعد تعرضها لهجوم سيبراني، مؤخرًا."
+  },
+  {
+   "source": "Al-Quds",
+   "country": "Palestine",
+   "tier": "4",
+   "title": "وفاة سائق أمريكي من أصل صومالي متأثراً بهجوم عنصري في مينيابوليس",
+   "link": "https://alquds.com/ar/posts/279808-somali-uber-driver-dies-minneapolis-attack",
+   "published": "2026-11-29T03:29:18+00:00",
+   "summary": "توفي السائق محمد يوسف في مينيابوليس متأثراً بجراح أصيب بها في هجوم عنصري شمل الخنق والدهس بسيارته الخاصة."
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces, fires at least two executives",
+   "link": "https://www.dailymail.com/news/article-16329753/Musk-furious-Iran-Russia-exploit-Starlink.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T03:28:27+00:00",
+   "summary": "Elon Musk's Starlink fired two executives after Iran used the satellite internet services in attacks on ‌US forces after the United States and Israel launched strikes against Iran."
+  },
+  {
+   "source": "Gulf News",
+   "country": "United Arab Emirates",
+   "tier": "4",
+   "title": "Middle East tensions: Iran warns over Hormuz; Saudi Arabia-Houthi trade strikes; Israel eyes coalition talks",
+   "link": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
+   "published": "2026-11-29T03:26:42+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Veto Gate",
+   "country": "Egypt",
+   "tier": "4",
+   "title": "منع طائرة من الهبوط في مطار لوس أنجلوس بعد لحظات من وقوع زلزال (فيديو)",
+   "link": "https://www.vetogate.com/5780423",
+   "published": "2026-11-29T03:21:20+00:00",
+   "summary": "ضرب زلزال بلغت شدته 5 درجات قبالة الساحل الغربي للولايات المتحدة، السبت، وتسبب باهتزازات قوية في لوس أنجلوس..."
+  },
+  {
+   "source": "Legit.ng",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Tinubu breaks silence on the state of Nigeria’s opposition ahead of 2027 election",
+   "link": "https://www.legit.ng/politics/1743827-2027-election-tinubu-issues-notable-verdict-opposition-parties-nigeria/",
+   "published": "2026-11-29T03:07:27+00:00",
+   "summary": "President Bola Tinubu has shared a major view on Nigeria’s opposition parties ahead of the 2027 elections, making a notable statement about their political standing."
+  },
+  {
+   "source": "TASS",
+   "country": "Russia",
+   "tier": "4",
+   "title": "Iran could use Starlink to attack US facilities in Middle East — WP",
+   "link": "https://tass.com/world/2226503",
+   "published": "2026-11-29T03:07:01+00:00",
+   "summary": "According to the newspaper, Iran may have used Starlink to strike targets including a US military facility in Kuwait"
+  },
+  {
+   "source": "Punch",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Imo policeman allegedly sells filmmaker’s car",
+   "link": "https://punchng.com/imo-policeman-allegedly-sells-filmmakers-car/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-11-29T03:04:39+00:00",
+   "summary": "Filmmaker Darlington Ibekwe accuses Imo CID officer Ikenna Njoku of selling his SUV without consent. A lawyer says fraudulent conversion questions arise.\n\nRead More: https://punchng.com/imo-policeman-allegedly-sells-filmmakers-car/"
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Katie Holmes, 47, matches outfits with artist toyboy Jason Bard Yarmosky, 39, as they surface in NYC after PDA red carpet outings",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16329065/Katie-Holmes-matches-outfits-Jason-Bard-Yarmosky-NYC.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T03:04:05+00:00",
+   "summary": "The couple braved the rain in the Big Apple on Friday in coordinating black coats."
+  },
+  {
+   "source": "This Day",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "We are Ready for 2027 Elections, Amupitan Declares as Apathy Mars Commission’s Mock Polls",
+   "link": "https://www.thisdaylive.com/2026/11/29/we-are-ready-for-2027-elections-amupitan-declares-as-apathy-mars-commissions-mock-polls/",
+   "published": "2026-11-29T03:03:48+00:00",
+   "summary": "•Says INEC, security agencies addressing security concerns ahead of general election •Yiaga Africa: Mock exercise revealed operational, technological issues that require attention The Chairman of the Independent Electoral Commission (INEC),"
+  },
+  {
+   "source": "Punch",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "NDC, APC trade blames over attacks on opposition",
+   "link": "https://punchng.com/ndc-apc-trade-blames-over-attacks-on-opposition/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-11-29T03:03:42+00:00",
+   "summary": "NDC accuses APC of using political violence to deter voters ahead of 2027 elections. APC denies sponsoring attacks, saying it has also been a victim.\n\nRead More: https://punchng.com/ndc-apc-trade-blames-over-attacks-on-opposition/"
+  },
+  {
+   "source": "Punch",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Three die in C’River festival feud",
+   "link": "https://punchng.com/three-die-in-criver-festival-feud/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-11-29T03:02:47+00:00",
+   "summary": "Three people died and two houses were burnt in an Agoi-Ekpo communal clash in Yakurr, Cross River, after a festival dispute. Police say calm has been resto\n\nRead More: https://punchng.com/three-die-in-criver-festival-feud/"
+  },
+  {
+   "source": "Spiegel",
+   "country": "Germany",
+   "tier": "2",
+   "title": "Iran: Militär soll Starlink für Angriffe auf US-Truppen genutzt haben",
+   "link": "https://www.spiegel.de/ausland/iran-militaer-soll-starlink-fuer-angriffe-auf-us-truppen-genutzt-haben-a-f885d5ea-15cf-43d6-9829-062d94477d19#ref=rss",
+   "published": "2026-11-29T03:02:00+00:00",
+   "summary": "Elon Musks Satellitendienst wurde laut »Washington Post« vom iranischen Militär für Attacken auf US-Ziele eingesetzt. Demnach soll der Techmogul äußerst ungehalten auf diese Neuigkeit reagiert haben."
+  },
+  {
+   "source": "ZEIT ONLINE",
+   "country": "Germany",
+   "tier": "2",
+   "title": "Gefährliche Altlasten: Suche nach Weltkriegsbomben soll schneller werden",
+   "link": "https://www.zeit.de/news/2026-11/29/suche-nach-weltkriegsbomben-soll-schneller-werden",
+   "published": "2026-11-29T03:00:43+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Ethnos",
+   "country": "Greece",
+   "tier": "2",
+   "title": "Cyber Monday: Έρχονται νέες προσφορές - Τι να προσέξετε",
+   "link": "https://www.ethnos.gr/Economy/article/433967/cybermondayerxontaineesprosforestinaprosexete",
+   "published": "2026-11-29T03:00:00+00:00",
+   "summary": "Ευκαιρία για ακόμη μία μέρα με ειδικές τιμές θα έχουν οι καταναλωτές"
+  },
+  {
+   "source": "Punch",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Delta rally killing: Police arrest four",
+   "link": "https://punchng.com/delta-rally-killing-police-arrest-four/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-11-29T02:59:24+00:00",
+   "summary": "Delta police arrest four and hunt 14 others over the Delta rally killing at the NDC campaign in Uduere, Ughelli North, as Omo-Agege is yet to honour invita\n\nRead More: https://punchng.com/delta-rally-killing-police-arrest-four/"
+  },
+  {
+   "source": "Mediafax",
+   "country": "Romania",
+   "tier": "2",
+   "title": "Zelenski impune restricții privind relatările despre infrastructura lovită de Rusia. Atacurile cu drone fac noi victime",
+   "link": "https://www.mediafax.ro/externe/zelenski-impune-restrictii-privind-relatarile-despre-infrastructura-lovita-de-rusia-atacurile-cu-drone-fac-noi-victime-23851487",
+   "published": "2026-11-29T02:58:33+00:00",
+   "summary": "Președintele ucrainean Volodimir Zelenski a dispus măsuri urgente pentru restricționarea publicării informațiilor despre pagubele provocate de atacurile rusești asupra infrastructurii critice și despre termenele de reparare a obiectivelor afectate."
+  },
+  {
+   "source": "Citizen Digital",
+   "country": "Kenya",
+   "tier": "3",
+   "title": "Somali pirates hijack UAE ship from Yemen: security officials",
+   "link": "https://citizen.digital/article/somali-pirates-hijack-uae-ship-from-yemen-security-officials-n394727",
+   "published": "2026-11-29T02:55:00+00:00",
+   "summary": "Piracy has seen a resurgence in the waters off the Horn of Africa with at least 16 attacks since April, the highest level since 2013."
+  },
+  {
+   "source": "Times of Oman",
+   "country": "Oman",
+   "tier": "3",
+   "title": "Spain heads into decisive election on Nov 29 as Sanchez faces possible conservative shift",
+   "link": "https://timesofoman.com//article/179701-spain-heads-into-decisive-election-on-nov-29-as-sanchez-faces-possible-conservative-shift",
+   "published": "2026-11-29T02:54:44+00:00",
+   "summary": "Madrid: More than 38.6 million Spaniards are eligible to vote in Sunday's general election, which could see Prime Minister Pedro Sanchez retain power or..."
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Listen to incredible moment air traffic controller keeps his cool as he guides pilot away from earthquake just seconds before jet was about to land",
+   "link": "https://www.dailymail.com/news/article-16329907/los-angeles-earthquake-pilot-lax-video-air-traffic-control.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T02:53:29+00:00",
+   "summary": "An earthquake with a preliminary magnitude of 5.0 hit the Los Angeles and Orange County area on Saturday morning around 9.30am local time. It was the strongest in the area since 2014."
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Strictly's Katya Jones fumes at John Nellis over his outfit choice while Lacey Turner FLEES the floor mid-dance as fans hail Instant Dance segment 'Total chaos!'",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16329321/Strictly-Lacey-Turner-10s-series-Waltz-fans-fears-danceoff-placed-death-slot.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T02:52:21+00:00",
+   "summary": "Strictly Come Dancing descended into 'total chaos' on Saturday night as the seven remaining couple's took on the Instant Dance segment, with very mixed results."
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Second earthquake rattles California after plane was forced to abort landing and windows shattered at LAX: 'It just shook my building'",
+   "link": "https://www.dailymail.com/news/article-16329273/los-angeles-earthquake-southern-california.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T02:47:17+00:00",
+   "summary": "Southern California was rocked by two powerful earthquakes on Saturday, sending shockwaves along the coastline during one of the busiest travel weekends of the year."
+  },
+  {
+   "source": "Times of Oman",
+   "country": "Oman",
+   "tier": "3",
+   "title": "Strong 5.0 earthquake rocks Los Angeles; flight landing aborted amid dozens of aftershocks, no major damage",
+   "link": "https://timesofoman.com//article/179699-strong-50-earthquake-rocks-los-angeles-flight-landing-aborted-amid-dozens-of-aftershocks-no-major-damage",
+   "published": "2026-11-29T02:45:37+00:00",
+   "summary": "Los Angeles: A preliminary magnitude 5.0 earthquake struck off the coast of Los Angeles on Saturday morning, forcing a Delta Air Lines flight to abort its..."
+  },
+  {
+   "source": "TASS",
+   "country": "Russia",
+   "tier": "4",
+   "title": "Moldova’s Gagauz autonomy to hold elections amid conflict with Chisinau",
+   "link": "https://tass.com/world/2226501",
+   "published": "2026-11-29T02:42:01+00:00",
+   "summary": "The votes were called following the removal of regional head Evghenia Gutsul, who represented the opposition Shor party"
+  },
+  {
+   "source": "SANA",
+   "country": "Syria",
+   "tier": "4",
+   "title": "مقتل 14 شخصاً وإحراق عشرات المنازل والمتاجر في هجوم مسلح وسط نيجيريا",
+   "link": "https://sana.sy/international/2648057/",
+   "published": "2026-11-29T02:36:27+00:00",
+   "summary": "قتل 14 شخصاً وأصيب آخرون بجروح، وأحرقت عشرات المنازل والمتاجر والممتلكات، جراء هجوم شنه مسلحون على بلدة لوما سانكي في منطقة بورغو بولاية النيجر، وسط غرب نيجيريا."
+  },
+  {
+   "source": "This Day",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Bolivia Referee Attacks Goalkeeper After Cup Final",
+   "link": "https://www.thisdaylive.com/2026/11/29/bolivia-referee-attacks-goalkeeper-after-cup-final/",
+   "published": "2026-11-29T02:32:26+00:00",
+   "summary": "Bolivian referee Jordy Alemán has come in for widespread criticism after throwing a powerful punch to the face of Argentine goalkeeper Cristian Martínez, of Real Potosí, during the second leg"
+  },
+  {
+   "source": "Al-Ghad",
+   "country": "Jordan",
+   "tier": "4",
+   "title": "40 دقيقة من الرعب.. طائرة تحلق في السماء بعد عطل في المحرك",
+   "link": "https://alghad.com/Section-170/%D8%AF%D9%88%D9%84%D9%8A/40-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D8%B9%D8%A8-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%AA%D8%AD%D9%84%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%A1-%D8%A8%D8%B9%D8%AF-%D8%B9%D8%B7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D9%83-2105437",
+   "published": "2026-11-29T02:30:58+00:00",
+   "summary": "بعد لحظات من إقلاعها، سمع ركاب طائرة تابعة لشركة \"إيزي جيت\" صوت انفجار قوي من الجانب الأيسر للطائرة، أعقبه حدوث اهتزازات شديدة وانبعاث أصوات غريبة."
+  },
+  {
+   "source": "This Day",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Governors, IG in the Dock over Political Violence",
+   "link": "https://www.thisdaylive.com/2026/11/29/governors-ig-in-the-dock-over-political-violence/",
+   "published": "2026-11-29T02:29:57+00:00",
+   "summary": "Ejiofor Alike&#160;reports that the failure of the police to arrest and prosecute the perpetrators of political violence in Delta, Enugu, Edo, Benue, Lagos and other states has raised doubts over"
+  },
+  {
+   "source": "This Day",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "2027 and the Shrinking of Democratic Space",
+   "link": "https://www.thisdaylive.com/2026/11/29/2027-and-the-shrinking-of-democratic-space/",
+   "published": "2026-11-29T02:28:07+00:00",
+   "summary": "With the 2027 general election fast approaching, the manner in which the ruling All Progressives Congress (APC) has shut out opposition political parties from mounting billboards and other campaign advertisements"
+  },
+  {
+   "source": "This Day",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Uduere Killings: Honour Police Invitation, Nobody is Above the Law, Delta CP Warns Omo-Agege",
+   "link": "https://www.thisdaylive.com/2026/11/29/uduere-killings-honour-police-invitation-nobody-is-above-the-law-delta-cp-warns-omo-agege/",
+   "published": "2026-11-29T02:26:59+00:00",
+   "summary": "•Police arrest four suspects, launch manhunt for 14 others Sylvester Idowu in Warri&#160; The Commissioner for Police in Delta, Samuel E. Erale, has warned the former Deputy President of the"
+  },
+  {
+   "source": "Gulf News",
+   "country": "United Arab Emirates",
+   "tier": "4",
+   "title": "Los Angeles earthquake: Delta flight makes dramatic go-around at LAX airport",
+   "link": "https://gulfnews.com/world/americas/los-angeles-earthquake-delta-flight-makes-dramatic-go-around-at-lax-airport-1.500764668",
+   "published": "2026-11-29T02:24:36+00:00",
+   "summary": ""
+  },
+  {
+   "source": "This Day",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Lagos Sinking by 5mm a Year, Raising Flood Risk, Study Finds",
+   "link": "https://www.thisdaylive.com/2026/11/29/lagos-sinking-by-5mm-a-year-raising-flood-risk-study-finds/",
+   "published": "2026-11-29T02:22:31+00:00",
+   "summary": "Lagos is sinking by an average of five millimetres a year, faster than previously estimated, according to a study that warned that the gradual loss of land elevation could leave"
+  },
+  {
+   "source": "TASS",
+   "country": "Russia",
+   "tier": "4",
+   "title": "Russian air defenses take down 19 more Moscow-bound drones",
+   "link": "https://tass.com/politics/2226499",
+   "published": "2026-11-29T02:18:01+00:00",
+   "summary": "First responders are working at the crash site"
+  },
+  {
+   "source": "This Day",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Atiku to Nigerians: Share Your Experiences on INEC’s Test of IReV and BVAS",
+   "link": "https://www.thisdaylive.com/2026/11/29/atiku-to-nigerians-share-your-experiences-on-inecs-test-of-irev-and-bvas/",
+   "published": "2026-11-29T02:17:23+00:00",
+   "summary": "Chuks Okocha in Abuja&#160; The presidential candidate of the African Democratic Congress (ADC), Atiku Abubukar, has asked Nigerians who participated in yesterday’s mock election organised by the Independent National Electoral"
+  },
+  {
+   "source": "This Day",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Obi Pledges to Jail Corrupt Officials, Tackle Insecurity If Elected",
+   "link": "https://www.thisdaylive.com/2026/11/29/obi-pledges-to-jail-corrupt-officials-tackle-insecurity-if-elected/",
+   "published": "2026-11-29T02:15:15+00:00",
+   "summary": "Boniface Okoro in Umuahia The presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, has vowed to jail anyone involved in corruption if elected president, saying his government would"
+  },
+  {
+   "source": "RTE News",
+   "country": "Ireland",
+   "tier": "2",
+   "title": "Iran used Elon Musk's Starlink in attacks on US - reports",
+   "link": "https://www.rte.ie/news/2026/1129/1601026-iran-starlink/",
+   "published": "2026-11-29T02:14:50+00:00",
+   "summary": "Iran used SpaceX's Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, the Washington Post has reported, citing sources."
+  },
+  {
+   "source": "Al-Quds",
+   "country": "Palestine",
+   "tier": "4",
+   "title": "زلزال بقوة 5 درجات يضرب لوس أنجليس ويحدث أضراراً مادية في المطار ومنشآت نفطية",
+   "link": "https://alquds.com/ar/posts/279791-los-angeles-earthquake-damages-airport",
+   "published": "2026-11-29T02:13:41+00:00",
+   "summary": "ضرب زلزال بقوة 5 درجات مدينة لوس أنجليس الأمريكية، مما تسبب في أضرار مادية بمطار المدينة ومنشأة نفطية دون تسجيل إصابات بشرية."
+  },
+  {
+   "source": "ISNA",
+   "country": "Iran",
+   "tier": "4",
+   "title": "حملات توپخانه‌ای و هوایی رژیم صهیونیستی به جنوب لبنان",
+   "link": "https://www.isna.ir/news/1405090804911/%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D9%BE%D8%AE%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%88-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
+   "published": "2026-11-29T02:08:55+00:00",
+   "summary": "رژیم صهیونیستی در ادامه نقض آتش‌بس و حملات خود به جنوب لبنان، چندین منطقه را هدف حملات هوایی و توپخانه‌ای قرار داد و انفجاری بزرگ در شهر کفر تبنیت انجام داد."
+  },
+  {
+   "source": "ABC",
+   "country": "Spain",
+   "tier": "2",
+   "title": "La cara que se le va a quedar al perdedor de hoy: historia de un drama épico",
+   "link": "https://www.abc.es/espana/cara-quedar-perdedor-hoy-historia-drama-epico-20261128023207-nt.html",
+   "published": "2026-11-29T02:02:24+00:00",
+   "summary": "Y llegó el día. A España, a nuestra Españita que diría el gran Chapu, le toca demostrar que es un país maduro y serio que es capaz de mandar a casa a quien ha representado la etapa más siniestra, corrupta, oscura y mentirosa de nuestra historia democrática. Espero que este país no nos defraude. No vaya a ser que haya que dar la razón a esos que dicen que este es un magnífico lugar lleno de gente p"
+  },
+  {
+   "source": "Gulf News",
+   "country": "United Arab Emirates",
+   "tier": "4",
+   "title": "Earthquake and multiple aftershocks rattle Los Angeles, disrupts flights and triggers safety checks",
+   "link": "https://gulfnews.com/world/americas/earthquake-and-multiple-aftershocks-rattle-los-angeles-disrupts-flights-and-triggers-safety-checks-1.500764664",
+   "published": "2026-11-29T01:59:33+00:00",
+   "summary": ""
+  },
+  {
+   "source": "SANA",
+   "country": "Syria",
+   "tier": "4",
+   "title": "منظمة الصحة العالمية تدعو الولايات المتحدة إلى رفع العقوبات عن كوبا",
+   "link": "https://sana.sy/international/2648047/",
+   "published": "2026-11-29T01:55:00+00:00",
+   "summary": "دعا المدير العام لمنظمة الصحة العالمية تيدروس أدهانوم غيبريسوس، مساء أمس السبت، الولايات المتحدة إلى رفع العقوبات المفروضة على كوبا، محذراً من تداعياتها على القطاع الصحي، ولا سيما على الأطفال، وذلك عقب زيارة أجراها إلى الجزيرة."
+  },
+  {
+   "source": "Al Jazeera",
+   "country": "Qatar",
+   "tier": "2",
+   "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+   "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+   "published": "2026-11-29T01:53:50+00:00",
+   "summary": "The opposition Liberal-National coalition wins at least 49 seats in the 88-member lower house in a Labor stronghold."
+  },
+  {
+   "source": "Al Jazeera",
+   "country": "Qatar",
+   "tier": "2",
+   "title": "Police officer set on fire during Albania protests",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+   "published": "2026-11-29T01:47:57+00:00",
+   "summary": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police."
+  },
+  {
+   "source": "FAZ",
+   "country": "Germany",
+   "tier": "2",
+   "title": "Business-Ticker: Lies attackiert Volkswagen im Tarifstreit",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-umweltminister-schneider-plaediert-fuer-umbau-des-rheins-faz-200452404.html",
+   "published": "2026-11-29T01:37:58+00:00",
+   "summary": "Das Verhalten von VW sei „keine Art des Umgangs“, klagt Niedersachsens Ministerpräsident +++ OpenAI reicht Gegenklage gegen Apple ein +++ Weiteres Urteil gegen Benko +++ alle Neuigkeiten im Unternehmen-Liveblog"
+  },
+  {
+   "source": "Citizen Digital",
+   "country": "Kenya",
+   "tier": "3",
+   "title": "Airstrike on Myanmar wedding venue kills several",
+   "link": "https://citizen.digital/article/airstrike-on-myanmar-wedding-venue-kills-several-n394729",
+   "published": "2026-11-29T01:36:00+00:00",
+   "summary": "Myanmar has been in the throes of civil war since a coup deposed Aung San Suu Kyi's elected government in 2021, and monitoring group ACLED says more than 100,000 people have been killed on all sides."
+  },
+  {
+   "source": "ISNA",
+   "country": "Iran",
+   "tier": "4",
+   "title": "گزارش‌ها از حملات موشکی یمن به شرق عربستان و ریاض",
+   "link": "https://www.isna.ir/news/1405090804908/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%87%D8%A7-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%DB%8C%D9%85%D9%86-%D8%A8%D9%87-%D8%B4%D8%B1%D9%82-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D9%88-%D8%B1%DB%8C%D8%A7%D8%B6",
+   "published": "2026-11-29T01:22:31+00:00",
+   "summary": "همزمان با انتشار گزارش‌هایی از حمله موشکی نیروهای مسلح یمن به مناطق شرقی عربستان و ریاض، منابع سعودی از فعال شدن هشدارهای امنیتی و شنیده شدن صدای انفجار در پایتخت این کشور خبر دادند."
+  },
+  {
+   "source": "Kleine Zeitung",
+   "country": "Austria",
+   "tier": "2",
+   "title": "Bericht: Iran nutzte Starlink bei Attacken auf US-Truppen",
+   "link": "https://www.kleinezeitung.at/artikel/41501693/bericht-iran-nutzte-starlink-bei-attacken-auf-us-truppen",
+   "published": "2026-11-29T01:16:51+00:00",
+   "summary": "Der Iran hat einem Medienbericht zufolge den Satelliten-Internetdienst Starlink von SpaceX bei Angriffen auf US-Streitkräfte genutzt. Dies sei geschehen,..."
+  },
+  {
+   "source": "Deutsche Welle",
+   "country": "Germany",
+   "tier": "2",
+   "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+   "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+   "published": "2026-11-29T01:15:00+00:00",
+   "summary": "Francesca Albanese, a United Nations expert for the Palestinian territories, was denied entry to Costa Rica after immigration authorities said she was the subject of an \"alert\" over links to terrorist acts."
+  },
+  {
+   "source": "TASS",
+   "country": "Russia",
+   "tier": "4",
+   "title": "Arab coalition intercepts Houthi ballistic missile over Riyadh",
+   "link": "https://tass.com/world/2226491",
+   "published": "2026-11-29T01:14:01+00:00",
+   "summary": "Earlier, two ballistic missiles were reported to have been intercepted over the kingdom’s western regions"
+  },
+  {
+   "source": "Tiroler Tageszeitung",
+   "country": "Austria",
+   "tier": "2",
+   "title": "Bericht: Iran nutzte Starlink bei Attacken auf US-Truppen",
+   "link": "https://www.tt.com/artikel/30947994/bericht-iran-nutzte-starlink-bei-attacken-auf-us-truppen",
+   "published": "2026-11-29T01:13:52+00:00",
+   "summary": "Elon Musk soll wütend reagiert haben"
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Britain is being flooded by adverts pushing weight-loss jabs, poll finds",
+   "link": "https://www.dailymail.com/health/article-16329239/Britain-flooded-adverts-weight-loss-jabs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T01:13:11+00:00",
+   "summary": "More than a third of Britons see adverts for weight-loss jabs every day and almost one in five has bought them without a prescription, a survey suggests."
+  },
+  {
+   "source": "Al Jazeera",
+   "country": "Qatar",
+   "tier": "2",
+   "title": "Men in Vienna rally against violence towards women",
+   "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+   "published": "2026-11-29T01:08:17+00:00",
+   "summary": "Organisers say 2,500 people joined the rally, Austria&#039;s second male-led protest against gender-based violence this year."
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Beware of wedded bliss... it might put years on you! Study finds being happily married can make you age faster",
+   "link": "https://www.dailymail.com/news/article-16329437/Study-happily-married-age-faster.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T01:08:06+00:00",
+   "summary": "Many couples living in bliss show signs of faster cellular ageing - a process that makes vital organs and tissues appear older than a person's age in years."
+  },
+  {
+   "source": "Punch",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Interlawa, Benin Arsenal clash at Onikan",
+   "link": "https://punchng.com/interlawa-benin-arsenal-clash-at-onikan/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-11-29T01:02:38+00:00",
+   "summary": "Bottom-placed Inter Lagos host Benin Arsenal at the Mobolaji Johnson Arena, Onikan, on Sunday at 4pm, seeking to revive their season after a 5-0 loss.\n\nRead More: https://punchng.com/interlawa-benin-arsenal-clash-at-onikan/"
+  },
+  {
+   "source": "Mediafax",
+   "country": "Romania",
+   "tier": "2",
+   "title": "Referendum crucial pentru industria dronelor din Elveția. Exporturile militare, restricționate de legislația neutralității",
+   "link": "https://www.mediafax.ro/externe/referendum-crucial-pentru-industria-dronelor-din-elvetia-exporturile-militare-restrictionate-de-legislatia-neutralitatii-23851474",
+   "published": "2026-11-29T01:02:01+00:00",
+   "summary": "Elvețienii sunt chemați duminică la urne pentru a decide dacă legislația privind exporturile de materiale de război trebuie relaxată. Votul este urmărit cu interes de industria locală a dronelor, care s-a dezvoltat rapid pe fondul războiului din Ucraina."
+  },
+  {
+   "source": "Yeni Safak",
+   "country": "Turkey",
+   "tier": "4",
+   "title": "Şirketlere siber kalkan şart",
+   "link": "https://www.yenisafak.com/teknoloji/sirketlere-siber-kalkan-sart-4877546",
+   "published": "2026-11-29T01:00:00+00:00",
+   "summary": "İş kazalarına yönelik alınan önlemler kadar dijital tehditlere karşı hazırlıklı olmak da işletmeler için hayati önem taşıyor. Bir siber saldırı üretimi durdurabiliyor, müşteri verilerini açığa çıkarabiliyor, şirketlere milyonlarca dolarlık zarar verebiliyor. Siber Güvenlik Kanunu’yla yönetim kurullarının da gündemine giren bu yeni dönemde uzman istihdamı ve çalışan eğitimleri, iş güvenliği kadar k"
+  },
+  {
+   "source": "Yeni Safak",
+   "country": "Turkey",
+   "tier": "4",
+   "title": "Kiev'den Karadeniz'de ateşkes çağrısı",
+   "link": "https://www.yenisafak.com/gundem/kievden-karadenizde-ateskes-cagrisi-4877549",
+   "published": "2026-11-29T01:00:00+00:00",
+   "summary": "Rusya ile Ukrayna arasında süren savaşın bitirilmesi için yapılan diplomatik girişimler sonuç vermezken, Kiev’den tahıl ihracatı için Karadeniz’de ateşkes çağrısı geldi. Ukrayna Dışişleri Bakanlığı, ateşkes teklifinin aracı ülkelere sunulduğunu ve Rusya’nın cevabının beklendiğini bildirdi. Karadeniz’de süren karşılıklı saldırılar yüzünden ise deniz ticareti tamamen durma noktasında."
+  },
+  {
+   "source": "Yeni Safak",
+   "country": "Turkey",
+   "tier": "4",
+   "title": "Gazze’de Sınır Tanımayan Doktorlar’a saldırı",
+   "link": "https://www.yenisafak.com/dunya/gazzede-sinir-tanimayan-doktorlara-saldiri-4877551",
+   "published": "2026-11-29T01:00:00+00:00",
+   "summary": "İsrail, 10 Ekim 2025’te yürürlüğe giren ateşkese rağmen Gazze’ye bombardımanlarını sürdürüyor. Önceki gün Hamas mensubu diye katledilen 2 kişinin Sınır Tanımayan Doktorlar (MSF) çalışanı olduğu ortaya çıktı. MSF, “Bu, doğrudan Sınır Tanımayan Doktorlar'a yönelik bir saldırıdır” açıklaması yaptı."
+  },
+  {
+   "source": "Yeni Safak",
+   "country": "Turkey",
+   "tier": "4",
+   "title": "Hamas’tan ümmete dayanışma çağrısı",
+   "link": "https://www.yenisafak.com/dunya/hamastan-ummete-dayanisma-cagrisi-4877553",
+   "published": "2026-11-29T01:00:00+00:00",
+   "summary": "Hamas, geçtiğimiz sene yürürlüğe giren ateşkes anlaşmasına rağmen İsrail’in saldırılarına ve Gazze’ye uyguladığı ablukaya karşı dünya genelinde Filistin halkıyla dayanışma eylemlerinin artırılması çağrısında bulundu."
+  },
+  {
+   "source": "Yeni Safak",
+   "country": "Turkey",
+   "tier": "4",
+   "title": "İsrail’e artık daha fazlası yok",
+   "link": "https://www.yenisafak.com/dunya/israile-artik-daha-fazlasi-yok-4877554",
+   "published": "2026-11-29T01:00:00+00:00",
+   "summary": "ABD’de vergi mükelleflerinden toplanan paraların İsrail’e gitmemesi için yürütülen kampanyalar yayılıyor. Son olarak NBC’de “İsrail’e daha fazlası yok” başlığıyla yayınlanan reklam filmi tartışmalara yol açtı. İsrail lobisinin baskısıyla kaldırılan reklamda bir tarafta 400 dolarlık bisiklet alabilmek için yıl boyu çalışan ABD’li küçük bir kız, diğer tarafta ise İsrail’in ABD parasıyla aldığı bomba"
+  },
+  {
+   "source": "Punch",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Kwara family seeks abducted daughter’s rescue",
+   "link": "https://punchng.com/kwara-family-seeks-abducted-daughters-rescue/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-11-29T00:57:45+00:00",
+   "summary": "The family of 11-year-old Oluwanifemi Abiodun, abducted in the September 2025 Oke-Ode attack in Kwara, appeals for her rescue after more than 14 months.\n\nRead More: https://punchng.com/kwara-family-seeks-abducted-daughters-rescue/"
+  },
+  {
+   "source": "Al Jazeera",
+   "country": "Qatar",
+   "tier": "2",
+   "title": "Can the US regain influence in the Sahel?",
+   "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+   "published": "2026-11-29T00:49:29+00:00",
+   "summary": "Washington seeks to rebuild ties with military-led governments amid growing Russian and Chinese influence."
+  },
+  {
+   "source": "Punch",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "3SC hit with stadium ban, N5m fine over fan violence",
+   "link": "https://punchng.com/3sc-hit-with-stadium-ban-n5m-fine-over-fan-violence/?utm_source=rss.punchng.com&utm_medium=web",
+   "published": "2026-11-29T00:49:08+00:00",
+   "summary": "NPFL has banned Shooting Stars from their Ibadan stadium and fined them N5m after fan violence following the 1-1 draw with Rivers United.\n\nRead More: https://punchng.com/3sc-hit-with-stadium-ban-n5m-fine-over-fan-violence/"
+  },
+  {
+   "source": "Al-Monitor Iraq",
+   "country": "Iraq",
+   "tier": "4",
+   "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+   "link": "https://www.al-monitor.com/originals/2026/11/iran-used-starlink-attacks-us-forces-washington-post-reports",
+   "published": "2026-11-29T00:46:26+00:00",
+   "summary": "SAN FRANCISCO, Nov 28 (Reuters) - Iran used SpaceX's Starlink satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, the Washington Post said in a report on Saturday, citing sources.SpaceX CEO Elon Musk became enraged upon learning oftwo unauthorized uses of Starlink that his team concluded were related to Iran's efforts against US for"
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "MoD is urged to teach soldiers how to give comrades 'a good death' if drones prevent them from being rescued",
+   "link": "https://www.dailymail.com/news/article-16329551/MoD-soldiers-comrades-drones-prevent-rescued.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T00:45:47+00:00",
+   "summary": "MoD chiefs are being urged to extend palliative care training to ordinary soldiers so they can tend to seriously wounded comrades trapped by enemy fire and unable to be evacuated."
+  },
+  {
+   "source": "TASS",
+   "country": "Russia",
+   "tier": "4",
+   "title": "US seeks foothold near Iran’s borders via 'Trump Route' — Russian ambassador",
+   "link": "https://tass.com/politics/2226487",
+   "published": "2026-11-29T00:45:00+00:00",
+   "summary": "Alexey Dedov opined that the West’s true goal is to squeeze out Russia and Iran and build infrastructure under its own control near their borders"
+  },
   {
    "source": "Al-Ghad",
    "country": "Jordan",
@@ -1103,6 +1720,60 @@
    "link": "https://alghad.com/Section-184/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D9%85%D9%86%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A3%D9%85%D9%86-%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%B1-2105434",
    "published": "2026-11-29T00:43:25+00:00",
    "summary": "بحث مستشار الأمن القومي العراقي قاسم العبودي، السبت، مع أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي، في طهران، تنفيذ الاتفاق الأمني المشترك بين البلدين، في ظل تأكيد بغداد رفضها استخدام أراضيها منطلقا لشن هجمات على دول الجوار، إلى جانب بحث ضبط الحدود والتنسيق في مكافحة الإرهاب."
+  },
+  {
+   "source": "ZEIT ONLINE",
+   "country": "Germany",
+   "tier": "2",
+   "title": "Albanien: Tausende protestieren erneut gegen Albaniens Regierung",
+   "link": "https://www.zeit.de/politik/ausland/2026-11/proteste-albanien-tirana-regierung-edi-rama-ivanka-trump-luxusresort-jared-kushner",
+   "published": "2026-11-29T00:41:02+00:00",
+   "summary": "Nach zunächst friedlichen Protesten in Tirana haben Randalierer Steine und Brandsätze geworfen. Auslöser waren Pläne für ein mit Trumps Tochter verbundenes Luxushotel."
+  },
+  {
+   "source": "El Mundo",
+   "country": "Spain",
+   "tier": "2",
+   "title": "Todos los 'fantasmas' de Sánchez tras ocho años de relevos y destituciones desde Moncloa: del fraude fiscal de Máxim Huerta a los 115 muertos del tren con Puente",
+   "link": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6afc8acefdddff677e8b459f.html",
+   "published": "2026-11-29T00:36:55+00:00",
+   "summary": "Por crisis o por necesidad electoral, el presidente apartó a referentes políticos y 'caras bonitas'"
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Retired policeman, 75, punched by road rage thug forced to bring attacker to justice himself after force dropped charges despite footage of incident",
+   "link": "https://www.dailymail.com/news/article-16329535/Retired-officer-punched-angry-motorist-road-rage-row-reveals-police-barely-responded-999-call-asked-customer-feedback-investigating-crime.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T00:30:33+00:00",
+   "summary": "Peter Power, who worked for the Met Police for 22 years, said officers had 'lost the plot' on crimefighting after he was forced to effectively bring the attacker to justice himself."
+  },
+  {
+   "source": "Al-Quds",
+   "country": "Palestine",
+   "tier": "4",
+   "title": "منصور عباس يصف حماس بـ «الإرهاب» استجابة لشروط الانضمام لحكومة الاحتلال",
+   "link": "https://alquds.com/ar/posts/279784-mansour-abbas-labels-hamas-terrorist-coalition-talks",
+   "published": "2026-11-29T00:29:44+00:00",
+   "summary": "رئيس القائمة الموحدة منصور عباس يصف حركة حماس بـ «الإرهاب» استجابة لشروط آيزنكوت للانضمام للائتلاف الحكومي المقبل، وسط تشكيك من اليمين المتطرف."
+  },
+  {
+   "source": "El Mundo",
+   "country": "Spain",
+   "tier": "2",
+   "title": "En el supermercado chino de los drones de guerra para las trincheras de Ucrania",
+   "link": "https://www.elmundo.es/internacional/2026/11/29/6b040a56e85ece27238b4573.html",
+   "published": "2026-11-29T00:26:29+00:00",
+   "summary": "En el mayor bazar tecnológico de China, drones, cámaras térmicas, motores y sensores se venden para usos civiles, pero sus componentes también alimentan los arsenales de rusos y ucranianos"
+  },
+  {
+   "source": "Al Jazeera",
+   "country": "Qatar",
+   "tier": "2",
+   "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+   "published": "2026-11-29T00:25:48+00:00",
+   "summary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport."
   },
   {
    "source": "Al-Ghad",
@@ -1114,31 +1785,175 @@
    "summary": "أعلن المتحدث الرسمي باسم قوات التحالف \"تحالف دعم الشرعية في اليمن\"، اللواء الركن تركي المالكي، السبت، تنفيذ عملية رد عسكري لتدمير مصادر حيوية تستخدمها ميليشيا الحوثي الإرهابية في تنفيذ عملياتها العسكرية وتهديد الملاحة البحرية في جنوب البحر الأحمر ومضيق باب المندب."
   },
   {
-   "source": "Punch",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "Delta rally killing: Police arrest four",
-   "link": "https://punchng.com/delta-rally-killing-police-arrest-four/?utm_source=rss.punchng.com&utm_medium=web",
-   "published": "2026-11-29T00:03:24+00:00",
-   "summary": "Delta police arrest four suspects and launch a manhunt for 14 others over the Delta rally killing at Uduere, Ughelli North, during an NDC campaign.\n\nRead More: https://punchng.com/delta-rally-killing-police-arrest-four/"
+   "source": "Observador",
+   "country": "Portugal",
+   "tier": "2",
+   "title": "O papa que vê o diabo",
+   "link": "https://observador.pt/opiniao/o-papa-que-ve-o-diabo/",
+   "published": "2026-11-29T00:20:00+00:00",
+   "summary": "Não é nada protestante da minha parte mas diria: sigamos o Papa."
   },
   {
-   "source": "Punch",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "2027: Nollywood actor Emeka Ike joins Atiku’s ADC presidential campaign team",
-   "link": "https://punchng.com/2027-nollywood-actor-emeka-ike-joins-atikus-adc-presidential-campaign-team/?utm_source=rss.punchng.com&utm_medium=web",
-   "published": "2026-11-28T23:51:59+00:00",
-   "summary": "Nollywood actor Emeka Ike has been appointed Deputy State Coordinator of Atiku Abubakar&#8217;s ADC presidential campaign in the FCT ahead of the 2027 elections.\n\nRead More: https://punchng.com/2027-nollywood-actor-emeka-ike-joins-atikus-adc-presidential-campaign-team/"
+   "source": "Observador",
+   "country": "Portugal",
+   "tier": "2",
+   "title": "A Fraude do Prémio Leya",
+   "link": "https://observador.pt/opiniao/a-fraude-do-premio-leya/",
+   "published": "2026-11-29T00:15:08+00:00",
+   "summary": "Quem esteja minimamente familiarizado com a literatura portuguesa contemporânea, saberá que nos catálogos de grande parte das editoras nacionais não abunda a qualidade."
   },
   {
-   "source": "Al-Manar",
-   "country": "Lebanon",
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Once she was feted over her passionate global warming campaigns. But now the rabble rouser is under fire for embracing every Left-wing obsession going: Why the world has FINALLY had enough of keffiyeh-clad Greta",
+   "link": "https://www.dailymail.com/news/article-16329277/Why-world-FINALLY-keffiyeh-clad-Greta-Thunberg.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T00:14:13+00:00",
+   "summary": "Those who knew Thunberg, now 23, solely as a climate-change activist expressed dismay at her overt support for the proscribed British terrorist organisation Palestine Action."
+  },
+  {
+   "source": "Sabq",
+   "country": "Saudi Arabia",
+   "tier": "4",
+   "title": "التحالف: اعتراض وتدمير صاروخ باليستي أطلقته ميليشيا الحوثي الإرهابية باتجاه الرياض",
+   "link": "https://sabq.org/article/l9g5ar3",
+   "published": "2026-11-29T00:10:11+00:00",
+   "summary": "قال التحالف إن الدفاع الجوي اعترض ودمر صاروخًا باليستيًا أطلقته مليشيا الحوثي الإرهابية باتجاه الرياض."
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Nearly 90,000 people claiming enhanced disability benefit as they need help to wash, dress and eat... get a second handout to be a carer for somebody else",
+   "link": "https://www.dailymail.com/news/article-16329267/People-enhanced-disability-benefit-handout-carer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T00:04:36+00:00",
+   "summary": "In some cases, a couple can both be PIP claimants and both get Carer's Allowance if they convince benefit bosses that they manage to look after each other."
+  },
+  {
+   "source": "Citizen Digital",
+   "country": "Kenya",
    "tier": "3",
-   "title": "وزارة المعاشات البريطانية: تعرضنا لهجوم إلكتروني",
-   "link": "https://www.almanar.com.lb/article/1401132/",
-   "published": "2026-11-28T23:10:16+00:00",
-   "summary": "قالت وزارة العمل ومعاشات التقاعد البريطانية السبت إن هجوما إلكترونيا دفعها ​إلى إيقاف خدماتها عبر الإنترنت، في أحدث واقعة ‌قرصنة تستهدف شركات ومؤسسات بريطانية. وقال متحدث باسم الوزارة المعنية بإدارة المعاشات ومستحقات الرعاية الاجتماعية في بيان &#8220;يواصل فريقنا وخبراء الأمن الإلكتروني المتخصصون التحقيق ​في هجوم إلكتروني استهدف أنظمة الوزارة&#8221;، مؤكدا ​أن مدفوعات الإعانات ومعاشات التقاعد &#82"
+   "title": "Seven dead in new Nigerian village raid",
+   "link": "https://citizen.digital/article/seven-dead-in-new-nigerian-village-raid-n394730",
+   "published": "2026-11-29T00:03:00+00:00",
+   "summary": "Clashes between rival ethnic groups have killed nearly 100 people in the space of a week."
+  },
+  {
+   "source": "Evening Standard",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "DWP services remain offline after cyber attack",
+   "link": "https://www.standard.co.uk/news/politics/pat-mcfadden-services-labour-government-national-cyber-security-centre-b1306849.html",
+   "published": "2026-11-29T00:01:34+00:00",
+   "summary": "The Department for Work and Pensions confirmed it had been the subject of a deliberate attack."
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "New Mariella clash tearing apart Loose Women: The stars are furious, taking sides and bosses have called a crisis meeting. No wonder snitches called KATIE HIND to whisper... 'This could get out of hand!'",
+   "link": "https://www.dailymail.com/tvshowbiz/article-16329631/New-Mariella-clash-tearing-apart-Loose-Women-stars-furious-taking-sides-bosses-called-crisis-meeting-No-wonder-snitches-called-KATIE-HIND-whisper-hand.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-29T00:01:05+00:00",
+   "summary": "To many, Mariella has become the villain of this year's series thanks to a race row that erupted after she called fellow campmate AJ Odudu 'aggressive'."
+  },
+  {
+   "source": "BBC News",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Ministers consider new funding to support terror victims",
+   "link": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-11-29T00:00:29+00:00",
+   "summary": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option."
+  },
+  {
+   "source": "La Repubblica",
+   "country": "Italy",
+   "tier": "2",
+   "title": "Italy’s bicycle industry hits the brakes",
+   "link": "https://www.repubblica.it/en/news/2026/11/21/news/farewell_to_the_myth_of_the_bicycle_after_the_post-covid_boom_we_ve_lost_our_momentum-425739117/",
+   "published": "2026-11-29T00:00:00+00:00",
+   "summary": "After the post-pandemic cycling boom, historic Italian brands such as Bianchi are facing financial difficulties. The crisis extends well beyond national borders, with the bankruptcy of Dutch giant Accell putting up to 2,000 jobs at risk"
+  },
+  {
+   "source": "Al Jazeera",
+   "country": "Qatar",
+   "tier": "2",
+   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "published": "2026-11-28T23:57:47+00:00",
+   "summary": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling."
+  },
+  {
+   "source": "Tiroler Tageszeitung",
+   "country": "Austria",
+   "tier": "2",
+   "title": "Kiew will Medienberichterstattung über Schäden einschränken",
+   "link": "https://www.tt.com/artikel/30947991/kiew-will-medienberichterstattung-ueber-schaeden-einschraenken",
+   "published": "2026-11-28T23:52:59+00:00",
+   "summary": "Rauch über der Hauptstadt Kiew nach einer russischen Attacke"
+  },
+  {
+   "source": "Daily Mail",
+   "country": "United Kingdom",
+   "tier": "2",
+   "title": "Revealed: Turkish facial surgeons are helping illegal migrants - and potential terrorists - sneak into Britain by changing their appearance to match black market passports for just £330",
+   "link": "https://www.dailymail.com/news/article-16329387/Turkish-facial-surgeons-helping-illegal-migrants-potential-terrorists-sneak-Britain-changing-appearance-match-black-market-passports-just-350.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "published": "2026-11-28T23:50:11+00:00",
+   "summary": "Migrants are paying thousands of pounds for plastic surgery and hair transplants so they resemble the passport photos sold on the black market to people-smugglers."
+  },
+  {
+   "source": "TASS",
+   "country": "Russia",
+   "tier": "4",
+   "title": "Iran’s IRGC develops three new drones, including counterpart of US Switchblade 300",
+   "link": "https://tass.com/world/2226481",
+   "published": "2026-11-28T23:42:01+00:00",
+   "summary": "These drones can largely meet the operational needs of tactical ground units and bolster air defense capabilities against the growing threat of short-range small drones"
+  },
+  {
+   "source": "Sabq",
+   "country": "Saudi Arabia",
+   "tier": "4",
+   "title": "التحالف: تدمير منصة صواريخ باليستية بصعدة استُخدمت في الاعتداء على جازان",
+   "link": "https://sabq.org/article/3yhrwzd",
+   "published": "2026-11-28T23:35:34+00:00",
+   "summary": "أعلن التحالف تدمير منصة لإطلاق الصواريخ الباليستية في محافظة صعدة. وأوضح أن مليشيا الحوثي الإرهابية استخدمت المنصة في اعتدائها على جازان."
+  },
+  {
+   "source": "Kurir",
+   "country": "Serbia",
+   "tier": "3",
+   "title": "HAOS U ALBANIJI: U Tirani 47 osoba zatražilo lekarsku pomoć tokom i posle protesta",
+   "link": "https://www.kurir.rs/planeta/10175989/u-tirani-47-osoba-zatrazilo-lekarsku-pomoc-tokom-i-posle-protesta",
+   "published": "2026-11-28T23:27:55+00:00",
+   "summary": ""
+  },
+  {
+   "source": "Sabq",
+   "country": "Saudi Arabia",
+   "tier": "4",
+   "title": "التحالف: اعتراض وتدمير صاروخين باليستيين حوثيين باتجاه المنطقة الشرقية",
+   "link": "https://sabq.org/article/qqtwtfg",
+   "published": "2026-11-28T23:22:49+00:00",
+   "summary": "اعترضت الدفاعات الجوية ودمرت صاروخين باليستيين أطلقتهما مليشيا الحوثي الإرهابية باتجاه المنطقة الشرقية، وفق ما أعلنه التحالف. وأكد التحالف سقوط شظايا الاعتراض دون إصابات بين المدنيين، مشددًا على أن محاولات استهداف المدنيين والأعيان المدنية سيُرد عليها."
+  },
+  {
+   "source": "De Telegraaf",
+   "country": "Netherlands",
+   "tier": "2",
+   "title": "Opnieuw protesten met tienduizenden mensen in Frankrijk, oproerpolitie in actie met traangas",
+   "link": "https://www.telegraaf.nl/buitenland/opnieuw-protesten-met-tienduizenden-mensen-in-frankrijk-oproerpolitie-in-actie-met-traangas/165261174.html",
+   "published": "2026-11-28T23:22:45+00:00",
+   "summary": "In Frankrijk zijn demonstranten voor de zevende zaterdag op rij de straat op gegaan. Al weken wordt er geprotesteerd tegen onder meer de stijgende kosten van levensonderhoud en beter onderwijs. Deze zaterdag werd er specifiek aandacht gevraagd voor gendergerelateerd geweld."
+  },
+  {
+   "source": "El Pais",
+   "country": "Spain",
+   "tier": "2",
+   "title": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
+   "link": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
+   "published": "2026-11-28T23:14:38+00:00",
+   "summary": "La relatora especial de la ONU sobre Palestina acusa en esta entrevista con EL PAÍS al llegar a Ciudad de México al Gobierno costarricense de aplicar de manera automática las sanciones que EEUU le impuso"
   },
   {
    "source": "Aktuально.cz",
@@ -1168,22 +1983,13 @@
    "summary": "Do ulíc vyšli desiatky tisíc ľudí."
   },
   {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
+   "source": "Al Jazeera",
+   "country": "Qatar",
    "tier": "2",
-   "title": "Revealed: Turkish facial surgeons are helping illegal migrants - and potential terrorists - sneak into Britain by changing their appearance to match black market passports for just £330",
-   "link": "https://www.dailymail.com/news/article-16329387/Turkish-facial-surgeons-helping-illegal-migrants-potential-terrorists-sneak-Britain-changing-appearance-match-black-market-passports-just-350.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T22:48:02+00:00",
-   "summary": "Migrants are paying thousands of pounds for plastic surgery and hair transplants so they resemble the passport photos sold on the black market to people-smugglers."
-  },
-  {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Retired policeman, 75, punched by road rage thug forced to bring attacker to justice himself after force dropped charges despite footage of incident",
-   "link": "https://www.dailymail.com/news/article-16329535/Retired-officer-punched-angry-motorist-road-rage-row-reveals-police-barely-responded-999-call-asked-customer-feedback-investigating-crime.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T22:45:19+00:00",
-   "summary": "Peter Power, who worked for the Met Police for 22 years, said officers had 'lost the plot' on crimefighting after he was forced to effectively bring the attacker to justice himself."
+   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+   "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+   "published": "2026-11-28T22:52:21+00:00",
+   "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue."
   },
   {
    "source": "Deutsche Welle",
@@ -1276,15 +2082,6 @@
    "summary": "The girl was found at a property in east London on Friday afternoon after fears about her welfare."
   },
   {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Strictly's Katya Jones fumes at John Nellis over his outfit choice while Lacey Turner FLEES the floor mid-dance as fans hail Instant Dance segment 'Total chaos!'",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16329321/Strictly-Lacey-Turner-10s-series-Waltz-fans-fears-danceoff-placed-death-slot.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T22:21:01+00:00",
-   "summary": "Strictly Come Dancing descended into 'total chaos' on Saturday night as the seven remaining couple's took on the Instant Dance segment, with very mixed results."
-  },
-  {
    "source": "Citizen Digital",
    "country": "Kenya",
    "tier": "3",
@@ -1301,6 +2098,15 @@
    "link": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html",
    "published": "2026-11-28T22:15:12+00:00",
    "summary": "Attendue au Mexique samedi 28 novembre, la rapporteuse spéciale de l’ONU s’est vue interdire jeudi l’entrée dans ce pays d’Amérique centrale. Les Autorités mentionnent une « alerte » pour des liens avec « des actes terroristes ». Le pays est pourtant connu pour sa défense des droits humains et son attachement au multilatéralisme."
+  },
+  {
+   "source": "Al-Jazeera Libya",
+   "country": "Libya",
+   "tier": "3",
+   "title": "قراصنة يغادرون سفينة شحن بعد اختطافها قبالة سواحل اليمن",
+   "link": "https://www.aljazeera.net/news/2026/11/29/%d9%85%d8%b3%d9%84%d8%ad%d9%88%d9%86-%d9%8a%d8%ba%d8%a7%d8%af%d8%b1%d9%88%d9%86-%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%b4%d8%ad%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d8%ae%d8%aa%d8%b7%d8%a7%d9%81%d9%87%d8%a7?traffic_source=rss",
+   "published": "2026-11-28T22:08:39+00:00",
+   "summary": "غادر 6 قراصنة سفينة شحن قبالة منطقة بلحاف اليمنية في خليج عدن بعد ساعات من الاستيلاء عليها، مع تأكيد هيئة عمليات التجارة البحرية البريطانية سلامة جميع أفراد طاقمها."
   },
   {
    "source": "TASS",
@@ -1337,24 +2143,6 @@
    "link": "https://pmo.ee/8591302",
    "published": "2026-11-28T22:01:00+00:00",
    "summary": "Oktobra vidū Franciju pārņēma protestu vilnis – cilvēki izgāja valsts lielāko pilsētu ielās, lai protestētu pret dzīves dārdzību un degvielas cenām. 17. oktobrī, kad demonstrācijās piedalījās ap 550 tūkstošiem cilvēku, Francijas policija desmit stundu laikā uz pūļiem izšāva aptuveni 22 tūkstošus asaru gāzes granātu. Mēnesi pēc notikušā apkopotas vairāk nekā 10 tūkstošu sieviešu liecības par kaitēj"
-  },
-  {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah's 'integrity and decency'",
-   "link": "https://www.dailymail.com/news/article-16328547/refugee-Iran-Amnesty-Palestine-praise-ayatollah.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T21:59:42+00:00",
-   "summary": "Sara Saei Joeghan, 46, arrived in the UK as a refugee from Iran in 2015 after being arrested and interrogated by the regime for joining anti-death penalty protests."
-  },
-  {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Once she was feted over her passionate global warming campaigns. But now the rabble rouser is under fire for embracing every Left-wing obsession going: Why the world has FINALLY had enough of keffiyeh-clad Greta",
-   "link": "https://www.dailymail.com/news/article-16329277/Why-world-FINALLY-keffiyeh-clad-Greta-Thunberg.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T21:59:27+00:00",
-   "summary": "Those who knew Thunberg, now 23, solely as a climate-change activist expressed dismay at her overt support for the proscribed British terrorist organisation Palestine Action."
   },
   {
    "source": "Blueprint",
@@ -1443,8 +2231,8 @@
    "tier": "2",
    "title": "Los Angeles secouée par un séisme de magnitude 5 ; aucune victime recensée",
    "link": "https://www.lemonde.fr/international/article/2026/11/28/los-angeles-secouee-par-un-seisme-de-magnitude-5-aucune-victime-recensee_6816146_3210.html",
-   "published": "2026-11-28T21:43:49+00:00",
-   "summary": "Les pompiers de Los Angeles ont confirmé que le tremblement de terre n’avait pas fait de dégâts significatifs, ajoutant que leur procédure d’urgence en cas de séisme était désormais terminée."
+   "published": "2026-11-28T21:43:46+00:00",
+   "summary": "Les pompiers de la métropole californienne ont confirmé que le tremblement de terre n’avait pas fait de dégâts significatifs, ajoutant que leur procédure d’urgence en cas de séisme était désormais terminée."
   },
   {
    "source": "Vanguard",
@@ -1528,6 +2316,15 @@
    "summary": "Six police officers, four journalists and nine protestors sought medical assistance"
   },
   {
+   "source": "Al-Jazeera Libya",
+   "country": "Libya",
+   "tier": "3",
+   "title": "موقف جديد لمنصور عباس تجاه حماس وبن غفير يشكك في دوافعه",
+   "link": "https://www.aljazeera.net/news/2026/11/29/%d9%85%d9%86%d8%b5%d9%88%d8%b1-%d8%b9%d8%a8%d8%a7%d8%b3-%d9%8a%d8%b5%d9%81-%d8%ad%d9%85%d8%a7%d8%b3-%d8%a8%d9%80%d8%a7%d9%84%d8%a5%d8%b1%d9%87%d8%a7%d8%a8%d9%8a%d8%a9-%d9%88%d8%a8%d9%86?traffic_source=rss",
+   "published": "2026-11-28T21:23:10+00:00",
+   "summary": "أعلن رئيس القائمة العربية الموحدة منصور عباس موقفا غير مسبوق بوصف حركة حماس بأنها &quot;إرهابية&quot; لاستيفاء شروط الانضمام للحكومة الإسرائيلية المقبلة برئاسة غادي آيزنكوت، وسط هجوم وتشكيك شديدين من اليمين."
+  },
+  {
    "source": "BBC News",
    "country": "United Kingdom",
    "tier": "2",
@@ -1562,15 +2359,6 @@
    "link": "https://www.yenisafak.com/dunya/afganistanda-ortaokul-yakininda-patlama-10-olu-4877531",
    "published": "2026-11-28T21:14:49+00:00",
    "summary": "Afganistan'ın Kunar vilayetinde ortaokul yakınında meydana gelen patlamada 10 kişi hayatını kaybetti, 110 kişi yaralandı. İçişleri Bakanlığı Sözcüsü Abdul Metin Kani, ön soruşturmaya göre sebebin ihmal ve dikkatsizlik olduğuna işaret etti."
-  },
-  {
-   "source": "Punch",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "Omo-Agege attack: Slain NDC member’s wife demands justice for husband",
-   "link": "https://punchng.com/omo-agege-attack-slain-ndc-members-wife-demands-justice-for-husband/?utm_source=rss.punchng.com&utm_medium=web",
-   "published": "2026-11-28T21:13:35+00:00",
-   "summary": "Gift Umukoro, wife of slain NDC member Efemena Umukoro, recounts how she learnt of his death in the Omo-Agege attack in Delta and demands justice.\n\nRead More: https://punchng.com/omo-agege-attack-slain-ndc-members-wife-demands-justice-for-husband/"
   },
   {
    "source": "De Telegraaf",
@@ -1645,15 +2433,6 @@
    "summary": "The AIDS Healthcare Foundation (AHF-Nigeria) has renewed its call for urgent and sustained action against HIV/AIDS, warning governments, corporate leaders and communities that the global fight against the epidemic is far from over.\nThe post HIV/AIDS not over, urgent action needed now &#8211; AHF Nigeria appeared first on Vanguard News."
   },
   {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Second earthquake rattles California after plane was forced to abort landing and windows shattered at LAX: 'It just shook my building'",
-   "link": "https://www.dailymail.com/news/article-16329273/los-angeles-earthquake-southern-california.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T21:00:44+00:00",
-   "summary": "Southern California was rocked by two powerful earthquakes on Saturday, sending shockwaves along the coastline during one of the busiest travel weekends of the year."
-  },
-  {
    "source": "The Irish Times",
    "country": "Ireland",
    "tier": "2",
@@ -1679,24 +2458,6 @@
    "link": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/papasakojo-kaip-vyko-koordinuota-dingusio-vargonininko-paieska-anyksciuose-pasitelkti-dronai-policija-ir-sauliai-59-2816874?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
    "published": "2026-11-28T20:57:35+00:00",
    "summary": "Šeštadienio vakarą „DRONE OPS“ komanda savo feisbuko paskyroje papasakojo daugiau detalių, kaip vyko dingusio vargonininko Deivydo paieška Anykščiuose, kurią, sukvietusi savanorius, organizacija vykdė nuo pat šeštadienio ryto."
-  },
-  {
-   "source": "Shehab News",
-   "country": "Palestine",
-   "tier": "4",
-   "title": "الاحتلال يقتحم مدينة البيرة",
-   "link": "https://shehabnews.net/ar/post?id=170915&slug=%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%8A%D9%82%D8%AA%D8%AD%D9%85-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%B1%D8%A9",
-   "published": "2026-11-28T20:55:13+00:00",
-   "summary": "قوات الاحتلال الإسرائيلي تقتحم مدينة البيرة وسط الضفة الغربية وتطلق الرصاص وقنابل الصوت والغاز المسيل للدموع دون تسجيل إصابات أو اعتقالات"
-  },
-  {
-   "source": "ZEIT ONLINE",
-   "country": "Germany",
-   "tier": "2",
-   "title": "Südwestfrankreich: Gewalt überschattet Protest gegen rechtes Festbankett in Frankreich",
-   "link": "https://www.zeit.de/politik/ausland/2026-11/proteste-biarritz-canon-francais-pierre-edouard-sterin",
-   "published": "2026-11-28T20:53:30+00:00",
-   "summary": "Hunderte Menschen haben gegen eine rechtsextreme Veranstaltung in Biarritz demonstriert. Am Rande des Protests kam es zu gewaltsamen Auseinandersetzungen mit der Polizei."
   },
   {
    "source": "Legit.ng",
@@ -1789,15 +2550,6 @@
    "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar."
   },
   {
-   "source": "Antena M",
-   "country": "Montenegro",
-   "tier": "2",
-   "title": "Globalni protest radnika \"Amazona\", traže pristojne plate i kolektivne ugovore",
-   "link": "https://www.antenam.net/clanak/globalni-protest-radnika-amazona-traze-pristojne-plate-i-kolektivne-ugovore",
-   "published": "2026-11-28T20:40:19+00:00",
-   "summary": ""
-  },
-  {
    "source": "Cumhuriyet",
    "country": "Turkey",
    "tier": "4",
@@ -1886,15 +2638,6 @@
    "link": "https://www.emirates247.com/uae/dubai-customs-helps-foil-three-intercontinental-drug-shipments-bound-for-africa/8249",
    "published": "2026-11-28T20:24:00+00:00",
    "summary": "In a new international security achievement that underscores Dubai’s leadership in combating transnational organised crime and protecting communities from the scourge of drugs, intelligence provided by Dubai Customs helped authorities in an African country foil the smuggling of three cross-border air shipments containing a total of 2.24 million narcotic pills weighing 1.42 tonnes. The operation de"
-  },
-  {
-   "source": "El Confidencial",
-   "country": "Spain",
-   "tier": "2",
-   "title": "Un menor de 11 años, herido crítico por arma blanca tras una pelea en Parcs del Penedès (Barcelona)",
-   "link": "https://www.elconfidencial.com/espana/2026-11-28/menor-herido-pelea-armas-blancas-1tna-1tps_4474902/",
-   "published": "2026-11-28T20:23:00+00:00",
-   "summary": "El pequeño recibió asistencia de urgencia y fue trasladado a un hospital, mientras los investigadores arrestaban a dos varones por el suceso en plena calle"
   },
   {
    "source": "An-Nahar",
@@ -2320,15 +3063,6 @@
    "summary": "Tusentals människor samlades i Albaniens huvudstad Tirana på lördagen för att kräva premiärminister Edi Ramas avgång."
   },
   {
-   "source": "El Mundo",
-   "country": "Spain",
-   "tier": "2",
-   "title": "Manifestantes atacan edificios gubernamentales en  nuevas protestas en Albania",
-   "link": "https://www.elmundo.es/internacional/2026/11/28/6b0ae1a9fc6c832e7e8b458b.html",
-   "published": "2026-11-28T19:18:51+00:00",
-   "summary": "Las protestas empezaron de forma pacífica pero enmascarados empezaron a romper ventanas. Coincide con el Día de la Independencia del país"
-  },
-  {
    "source": "Al Jazeera",
    "country": "Qatar",
    "tier": "2",
@@ -2363,15 +3097,6 @@
    "link": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-all-1573-rdf",
    "published": "2026-11-28T19:16:00+00:00",
    "summary": "The UK has confirmed a cyberattack on its welfare and pension systems, forcing several online services offline. Payments continue as normal, with no evidence so far that personal data was compromised."
-  },
-  {
-   "source": "Yeni Safak",
-   "country": "Turkey",
-   "tier": "4",
-   "title": "İzmit'te tramvay durağında dehşet anları: Genç kadına koşarak saldırdı",
-   "link": "https://www.yenisafak.com/gundem/izmitte-tramvay-duraginda-genc-kadina-saldiri-4877513",
-   "published": "2026-11-28T19:15:35+00:00",
-   "summary": "Kocaeli'nin İzmit ilçesinde tramvay durağında bekleyen genç kadına koşarak yaklaşan kişi saldırdı. Saldırı güvenlik kamerasına yansırken, polis ekiplerince yakalanan şüphelinin zihinsel engelli olduğu öğrenildi."
   },
   {
    "source": "Altaveu",
@@ -2446,15 +3171,6 @@
    "summary": "President Abdelmadjid Tebboune said the emergence of a new generation of officials through local elections was a promising sign, noting that indicators related to candidates’ educational backgrounds and ages reflected positive developments. Speaking after casting his ballot, the president said elections were the fundamental building block through which the will of the people is expressed, [&#8230;"
   },
   {
-   "source": "Correio da Manha",
-   "country": "Portugal",
-   "tier": "2",
-   "title": "<![CDATA[ Tensão em protestos entre a polícia e manifestantes em Tirana, na Albânia ]]>",
-   "link": "https://www.cmjornal.pt/cmtv/videos/detalhe/tensao-em-protestos-entre-a-policia-e-manifestantes-em-tirana-na-albania",
-   "published": "2026-11-28T19:02:56+00:00",
-   "summary": "Os confrontos entre a polícia e os manifestantes continuam este sábado na capital albanesa, Tirana. Os manifestantes têm provocado danos em vários pontos da cidade enquanto exigem a demissão do primeiro-ministro, Edi Rama."
-  },
-  {
    "source": "20 Minutos",
    "country": "Spain",
    "tier": "2",
@@ -2462,15 +3178,6 @@
    "link": "https://www.20minutos.es/mujer/belleza/colagen-flash-bomb-este-serum-deja-piel-tirante-es-una-las-ofertas-black-friday-belleza_7065051_0.html",
    "published": "2026-11-28T19:00:00+00:00",
    "summary": "Los sérums faciales son prácticamente imprescindibles en cualquier rutina de 'skincare'."
-  },
-  {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Katie Holmes, 47, matches outfits with artist toyboy Jason Bard Yarmosky, 39, as they surface in NYC after PDA red carpet outings",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16329065/Katie-Holmes-matches-outfits-Jason-Bard-Yarmosky-NYC.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T18:58:32+00:00",
-   "summary": "The couple braved the rain in the Big Apple on Friday in coordinating black coats."
   },
   {
    "source": "Blueprint",
@@ -2534,15 +3241,6 @@
    "link": "https://www.annahar.com/arab-world/arabian-levant/370773/سوريا-مقتل-أحد-المتورطين-باستهداف-دوريات-الجمارك-والأمن-في-طرطوس",
    "published": "2026-11-28T18:50:00+00:00",
    "summary": "أعلنت قوى الأمن الداخلي في سوريا اليوم السبت، مقتل المجرم نصر زهرة، أحد المتورطين باستهداف دوريات الجمارك والأمن في طرطوس، والمدعو إبراهيم الضاهر الذي كان برفقته، خلال عملية أمنية نفذت في قرية الربيعة بريف حماة.ونقلت وكالة الأنباء السورية (سانا) عن  مصدر أمني، أن العملية التي أسفرت عن مقتل نصر زهرة، والمدعو إبراهيم الضاهر، نفّذتها إدارة مكافحة الإرهاب في قرية الربيعة بريف حماة، عقب متابعة ورصد است"
-  },
-  {
-   "source": "Le Monde",
-   "country": "France",
-   "tier": "2",
-   "title": "Violences faites aux femmes : à Paris, plusieurs milliers de manifestants pour réclamer la loi intégrale",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html",
-   "published": "2026-11-28T18:48:15+00:00",
-   "summary": "Deux manifestations féministes se sont tenues samedi 28 novembre à Paris, rassemblant 12 500 personnes, selon la préfecture de police."
   },
   {
    "source": "SANA",
@@ -2644,15 +3342,6 @@
    "summary": "Nach dem Spiel zeigt sich Joshua Kimmich reuig: Seine Rote Karte nach Haareziehen ist für den Bayern-Interimskapitän selbst \"völlig unentschuldbar\". Sein Blackout ist für den Klub der nächste Tiefschlag. Lothar Matthäus fürchtet grundlegende Probleme."
   },
   {
-   "source": "Antena M",
-   "country": "Montenegro",
-   "tier": "2",
-   "title": "VIDEO Eskalacija na protestu u Tirani, osmoro primljeno u bolnicu",
-   "link": "https://www.antenam.net/clanak/video-eskalacija-na-protestu-u-tirani-osmoro-primljeno-u-bolnicu",
-   "published": "2026-11-28T18:32:39+00:00",
-   "summary": ""
-  },
-  {
    "source": "Daily News Egypt",
    "country": "Egypt",
    "tier": "4",
@@ -2707,15 +3396,6 @@
    "summary": "Police said the sisters were arrested after early investigations and would face a murder charge."
   },
   {
-   "source": "Yeni Safak",
-   "country": "Turkey",
-   "tier": "4",
-   "title": "ABD'nin California açıklarında 5 büyüklüğünde deprem",
-   "link": "https://www.yenisafak.com/dunya/california-aciklarinda-5-buyuklugunde-deprem-meydana-geldi-4877505",
-   "published": "2026-11-28T18:24:30+00:00",
-   "summary": "ABD'nin California eyaleti açıklarında 5 büyüklüğünde deprem meydana geldi. ABD Jeolojik Araştırma Merkezi (USGS), depremin merkez üssünün Manhattan Beach bölgesinin 6 kilometre batı açıkları olduğunu ve 12,2 kilometre derinlikte gerçekleştiğini açıkladı. Depremin ardından tsunami uyarısı yapılmadı."
-  },
-  {
    "source": "Il Giornale",
    "country": "Italy",
    "tier": "2",
@@ -2752,6 +3432,15 @@
    "summary": "Le parquet de Paris a lancé cette semaine un appel à la vigilance face à ces produits qui imitent de façon démultipliée les effets du THC. Les intoxications sont à la hausse. Deux morts ont été recensésGare Saint-Lazare, dans l’hypercentre de Paris, non loin des vitrines luxueuses des grands magasins, un commerce de CBD avec sa devanture criarde, comme il en existe beaucoup d’autres. La capitale e"
   },
   {
+   "source": "Daily Nation",
+   "country": "Kenya",
+   "tier": "3",
+   "title": "KDF soldier arrested over abduction of Nakuru businessman",
+   "link": "https://nation.africa/kenya/counties/nakuru/kdf-soldier-arrested-over-abduction-of-nakuru-businessman-5688092",
+   "published": "2026-11-28T18:10:28+00:00",
+   "summary": "Sergeant Obed Amenya was arrested following two reported abduction incidents in Njoro."
+  },
+  {
    "source": "La Vanguardia",
    "country": "Spain",
    "tier": "2",
@@ -2764,7 +3453,7 @@
    "source": "Al-Jazeera Libya",
    "country": "Libya",
    "tier": "3",
-   "title": "اليمن مباشر.. التحالف يعلن ردا عسكريا والحوثيون يستهدفون مواقع سعودية وسط تصاعد الغارات",
+   "title": "اليمن مباشر.. التحالف يعترض صاروخا باتجاه الرياض والحوثيون ينفذون 5 عمليات",
    "link": "https://www.aljazeera.net/news/liveblog/2026/11/29/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d9%8a%d8%b9%d9%84%d9%86-%d8%b1%d8%af%d8%a7-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a7?traffic_source=rss",
    "published": "2026-11-28T18:06:11+00:00",
    "summary": "تصاعدت المواجهات بين القوات الحكومية والحوثيين في اليمن، وسط غارات جوية وهجمات متبادلة، واختطاف سفينة شحن قبالة سواحل شبوة قبل استئناف رحلتها."
@@ -2777,15 +3466,6 @@
    "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
    "published": "2026-11-28T18:06:10+00:00",
    "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches."
-  },
-  {
-   "source": "Blueprint",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "2027 elections : I’m not withdrawing from presidential race – Makinde",
-   "link": "https://blueprint.ng/2027-elections-im-not-withdrawing-from-presidential-race-makinde/",
-   "published": "2026-11-28T18:06:06+00:00",
-   "summary": "Governor Seyi Makinde and Allied Peoples Movement (APM) presidential candidate on Saturday said has no intention whatsoever of withdrawing from the presidential race, stepping down [...]"
   },
   {
    "source": "KosovaPress",
@@ -2894,15 +3574,6 @@
    "link": "https://www.sozcu.com.tr/israil-sinir-tanimayan-doktorlari-hedef-aldi-dso-den-saldiriya-tepki-p385170",
    "published": "2026-11-28T17:50:36+00:00",
    "summary": "İsrail Sınır Tanımayan Doktorları hedef aldı: DSÖ’den saldırıya tepki"
-  },
-  {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Heartbreak of Adam Peaty's estranged family after baby joy with Holly Ramsay: Friends tell CODIE BULLEN of savage snub, his parents' upset... and a devastating new rift",
-   "link": "https://www.dailymail.com/tvshowbiz/article-16329019/Heartbreak-Adam-Peaty-family-baby-Holly-Ramsay-CODIE-BULLEN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T17:49:04+00:00",
-   "summary": "Never was the divide between the family of Holly Ramsay and the parents of Adam Peaty more pronounced than when the couple announced the birth of their daughter last week."
   },
   {
    "source": "The Independent",
@@ -3112,15 +3783,6 @@
    "summary": "De Ziua Independenței, Tirana, capitala Albaniei, a fost scena unor confruntări violente între protestatari și autorităţi, soldate cu mai mulţi rănişi, printre care poliţişti şi jurnalişti."
   },
   {
-   "source": "n-tv",
-   "country": "Germany",
-   "tier": "2",
-   "title": "Union attackiert Gesetzentwurf: Koalitionsstreit über die Rentenreform bekommt neue Härte",
-   "link": "https://www.n-tv.de/politik/Koalitionsstreit-ueber-die-Rentenreform-bekommt-neue-Haerte-id31589284.html",
-   "published": "2026-11-28T17:11:33+00:00",
-   "summary": "Sozialminister Schweitzer will seinen nicht abgestimmten Entwurf für die Rentenreform als Diskussionsgrundlage für einen Kompromiss verstanden wissen. Unionsvertreter reagieren dagegen pikiert auf das Vorgehen des Ministers ebenso wie auf den Inhalt des Gesetzentwurfs."
-  },
-  {
    "source": "Citizen Digital",
    "country": "Kenya",
    "tier": "3",
@@ -3146,15 +3808,6 @@
    "link": "https://en.philenews.com/politics/disy-election-neofytou-pamboridis-early-results-turnout/",
    "published": "2026-11-28T17:08:59+00:00",
    "summary": "Averof Neofytou has taken an early lead over Giorgos Pamboridis in the Democratic Rally&#8217;s (DISY) internal election to select its candidate for the 2028 presidential election, with turnout standing at just 31%. Around 15,000 of the party&#8217;s approximately 48,000 eligible members cast their ballots before polling stations closed. Early results, with 11% of the count [&#8230;]"
-  },
-  {
-   "source": "Shehab News",
-   "country": "Palestine",
-   "tier": "4",
-   "title": "وقفة في أم الفحم تنديداً باعتداءات المستوطنين والجريمة المنظمة",
-   "link": "https://shehabnews.net/ar/post?id=170901&slug=%D9%88%D9%82%D9%81%D8%A9-%D9%81%D9%8A-%D8%A3%D9%85-%D8%A7%D9%84%D9%81%D8%AD%D9%85-%D8%AA%D9%86%D8%AF%D9%8A%D8%AF%D8%A7%D9%8B-%D8%A8%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9",
-   "published": "2026-11-28T17:08:04+00:00",
-   "summary": "عشرات المواطنين يشاركون في وقفة احتجاجية بأم الفحم، رفضاً لاعتداءات المستوطنين في الداخل والضفة الغربية والجريمة المنظمة في المجتمع العربي."
   },
   {
    "source": "La Libre",
@@ -3209,24 +3862,6 @@
    "link": "https://www.nouvelobs.com/politique/20261128.OBS121415/comment-va-se-derouler-l-hommage-national-aux-victimes-de-l-attentat-de-trappes.html",
    "published": "2026-11-28T16:56:12+00:00",
    "summary": "Plus d’un mois après l’attentat terroriste de Trappes et La Verrière, qui a fait un mort et sept blessés, une date d’hommage national a enfin été fixée. Pourquoi si tardivement ? Où se déroulera la cérémonie ? Qui sera présent ? « Le Nouvel Obs » vous détaille ce que l’on sait."
-  },
-  {
-   "source": "NRK",
-   "country": "Norway",
-   "tier": "2",
-   "title": "Mann alvorleg skadd i eksplosjon i Rauma – bombegruppa fremme",
-   "link": "https://www.nrk.no/mr/mann-alvorleg-skadd-i-eksplosjon-i-rauma-_-bombegruppa-fremme-1.18090257",
-   "published": "2026-11-28T16:54:58+00:00",
-   "summary": "Ein mann er flogen til St. Olavs hospital med alvorlege skadar i ei hand etter ei eksplosjonsulykke i Rauma. Bombegruppa frå Oslo er no på staden."
-  },
-  {
-   "source": "BBC News",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T16:53:20+00:00",
-   "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
   },
   {
    "source": "LSM",
@@ -3292,15 +3927,6 @@
    "summary": "Një dron i policisë që përdorej për të përcjell turmën e protestuesve është rrëzuar në Tiranë."
   },
   {
-   "source": "Al Jazeera",
-   "country": "Qatar",
-   "tier": "2",
-   "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-   "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-   "published": "2026-11-28T16:43:01+00:00",
-   "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again."
-  },
-  {
    "source": "Krone.at",
    "country": "Austria",
    "tier": "2",
@@ -3335,15 +3961,6 @@
    "link": "https://www.reporter.al/2026/11/28/plumba-gome-dhe-uje-me-presion-edhe-mbi-gazetaret/",
    "published": "2026-11-28T16:39:53+00:00",
    "summary": "Forcat e Policisë gjatë protestës së zhvilluar më 28 Nëntor 2026. Foto: Xhemali Moku/ BIRN. Gazetari i Citizens.al, Lorin Kadiu po fotografonte një qytetar të plagosur nga ndërhyrja e policisë gjatë protestës së 28 Nëntorit, kur një fishek metalik i një bombule gazi e goditi atë në këmbë duke i shkaktuar gjakderdhje. “Isha duke fotografuar një qytetar që po lëvizte me motor, qartazi jo pjesëmarrës"
-  },
-  {
-   "source": "El Mundo",
-   "country": "Spain",
-   "tier": "2",
-   "title": "El \"orgullo\" de una Grecia herida de muerte y  queja de Abalde: \"Nuestra salud está en medio. El desgaste es brutal\"",
-   "link": "https://www.elmundo.es/deportes/baloncesto/2026/11/28/6b0aff32e4d4d8a9468b4578.html",
-   "published": "2026-11-28T16:39:49+00:00",
-   "summary": "La selección puede sellar virtualmente su clasificación para el Mundial ante los de Spanoulis, que se la juegan. Abalde, que vuelve a España y juega en 'casa', protesta por el calendario"
   },
   {
    "source": "KosovaPress",
@@ -3445,6 +4062,15 @@
    "summary": "Šeštadienį šimtai vyrų prie parlamento Vienoje surengė demonstraciją, reikalaudami nutraukti smurtą prieš moteris. Jie laikė plakatus su užrašais „Patriarchatas žudo“ ir „Abejingumas daro jus bendrininkais“."
   },
   {
+   "source": "Le Monde",
+   "country": "France",
+   "tier": "2",
+   "title": "Violences après le sacre du PSG : cinq personnes mises en examen pour « meurtre en bande organisée » d’un homme près des Champs-Elysées",
+   "link": "https://www.lemonde.fr/societe/article/2026/11/28/violences-apres-le-sacre-du-psg-cinq-personnes-mises-en-examen-pour-meurtre-en-bande-organisee-d-un-homme-pres-des-champs-elysees_6816127_3224.html",
+   "published": "2026-11-28T16:23:38+00:00",
+   "summary": "L’homme, roué de coups, avait été retrouvé par les policiers vers 4 heures du matin dans la nuit du 30 au 31 mai, après la victoire du PSG face à Arsenal en finale de la Ligue des champions, « saignant abondamment du visage », a rappelé le parquet."
+  },
+  {
    "source": "KosovaPress",
    "country": "Kosovo",
    "tier": "3",
@@ -3506,15 +4132,6 @@
    "link": "https://www.independent.co.uk/news/uk/home-news/huw-edwards-channel-4-documentary-downing-street-b3093155.html",
    "published": "2026-11-28T16:18:25+00:00",
    "summary": "Downing Street hit out at the documentary on the disgraced newsreader, saying ‘we have no interest in hearing what he has to say’"
-  },
-  {
-   "source": "Yemen Shabab",
-   "country": "Yemen",
-   "tier": "4",
-   "title": "الجيش اليمني يعلن تحييد 87 حوثياً وتدمير وإعطاب 63 آلية قتالية",
-   "link": "https://yemenshabab.net/sections/NEWS/news/الجيش-اليمني-يعلن-تحييد-87-حوثيا-وتدمير-وإعطاب-63-آلية-قتالية",
-   "published": "2026-11-28T16:17:12+00:00",
-   "summary": "أعلنت القوات المسلحة اليمنية، اليوم السبت، تنفيذ 779 عملية استهداف لمواقع وتجمعات وتعزيزات مليشيا الحوثي الإرهابية في مختلف جبهات القتال، ضمن عملية «فجر اليمن»، أسفرت عن تحييد 87 من قيادات المليشيا وعناصرها، وتدمير وإعطاب 63 آلية ووسيلة قتالية."
   },
   {
    "source": "De Morgen",
@@ -3616,15 +4233,6 @@
    "summary": "Šodien, 28. novembrī, aprit divi gadi kopš Gruzijas valdības lēmuma apturēt iestāšanās sarunas ar Eiropas Savienību (ES). Tas izraisīja plašus protestus, kas, lai arī laika gaitā kļuvuši mazāk apmeklēti, turpinās joprojām. Neraugoties uz aizliegumiem, apsūdzībām un policijas vardarbību, cilvēki Tbilisi katru vakaru iziet ielās, protestējot pret valdības politisko kursu. Arī šovakar.&nbsp;"
   },
   {
-   "source": "Legit.ng",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "2027 election: What Kano government said about Peter Obi's popularity",
-   "link": "https://www.legit.ng/politics/1743702-2027-elections-what-kano-government-peter-obis-popularity/",
-   "published": "2026-11-28T16:08:43+00:00",
-   "summary": "The Kano Government has commented on NDC's Peter Obi's popularity and chances in the colossal Northwest state ahead of the 2027 presidential election."
-  },
-  {
    "source": "RTE News",
    "country": "Ireland",
    "tier": "2",
@@ -3688,15 +4296,6 @@
    "summary": "Even with the CCTV footage of the middle-aged female crook - dressed in a black coat and blue headscarf - it's difficult to spot the moment she swipes her unsuspecting victim's phone."
   },
   {
-   "source": "Observador",
-   "country": "Portugal",
-   "tier": "2",
-   "title": "Tumultos na Albânia durante protestos anticorrupção",
-   "link": "https://observador.pt/2026/11/28/tumultos-na-albania-durante-protestos-anticorrupcao/",
-   "published": "2026-11-28T16:01:15+00:00",
-   "summary": "Durante o percurso, manifestantes arrancaram pedras da calçada para arremessar contra a polícia, incendiando contentores de lixo e usando 'cocktails molotov'."
-  },
-  {
    "source": "Nice-Matin Monaco",
    "country": "Monaco",
    "tier": "2",
@@ -3722,15 +4321,6 @@
    "link": "https://www.derstandard.at/story/3000000350822/der-coup-der-galeristen-die-kunst-des-betrugs-auf-hbo-max?ref=rss",
    "published": "2026-11-28T16:00:00+00:00",
    "summary": "Heute streamen: Dreiteilige Dokuserie über Joanna und Mikael Segelström, die ein millionenschweres Schneeballsystem aufgebaut haben sollen"
-  },
-  {
-   "source": "Al Jazeera",
-   "country": "Qatar",
-   "tier": "2",
-   "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-   "published": "2026-11-28T15:59:08+00:00",
-   "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue."
   },
   {
    "source": "n-tv",
@@ -3794,15 +4384,6 @@
    "link": "https://cyprus-mail.com/2026/11/28/indian-police-disperse-protest-outside-meta-offices-with-water-cannon",
    "published": "2026-11-28T15:52:19+00:00",
    "summary": "Police in the northern Indian state of Haryana used water cannon to disperse activists from the main opposition Congress party protesting outside Meta’s offices over allegations that the company is censoring opposition voices. Activists from the youth wing of the Congress party have staged massive protests outside Meta offices, accusing the company of acting in [&#8230;]"
-  },
-  {
-   "source": "Yeni Safak",
-   "country": "Turkey",
-   "tier": "4",
-   "title": "Sipariş getirdiği kadına dehşeti yaşattı: Kuryenin yumruklu saldırısı kamerada",
-   "link": "https://www.yenisafak.com/video/gundem/siparis-getirdigi-kadina-dehseti-yasatti-kuryenin-yumruklu-saldirisi-kamerada-4877490",
-   "published": "2026-11-28T15:51:29+00:00",
-   "summary": "Market siparişi veren bir kadın, adresi bulamadığı gerekçesiyle tartıştığı kuryenin yumruklu saldırısına uğradı. İddiaya göre sipariş poşetlerini apartmanın önüne bıraktığını söyleyerek kadını aşağı çağıran kurye, bina önünde yumruk atarak kadını yere serdi. Kadının burnunun ve dişinin kırıldığı öne sürülürken saldırı anları güvenlik kamerasına yansıdı."
   },
   {
    "source": "ARD Tagesschau",
@@ -3976,15 +4557,6 @@
    "summary": "Gases lacrimógenos en Biarritz, fiebre consumista en Nueva York, calor extremo, mareas contra el muro de Tijuana, protestas en La Paz y San Juan, y la moda africana en Dakar"
   },
   {
-   "source": "Yeni Safak",
-   "country": "Turkey",
-   "tier": "4",
-   "title": "Amasya'da 642 hafızın icazet sevinci: Salonda Filistin bayrağı da yer aldı",
-   "link": "https://www.yenisafak.com/video/gundem/amasyada-642-hafizin-icazet-sevinci-salonda-filistin-bayragi-da-yer-aldi-4877488",
-   "published": "2026-11-28T15:15:10+00:00",
-   "summary": "Amasya'da hafızlık eğitimlerini tamamlayan 642 öğrenci için icazet merasimi düzenlendi. Kur'an-ı Kerim tilavetiyle devam eden törende hafızlar bir araya gelirken Gazze'de yaşananlara da sessiz kalınmadı. İsrail'in saldırılarına tepki amacıyla salona Filistin bayrağı asıldı."
-  },
-  {
    "source": "Asharq Al-Awsat",
    "country": "Saudi Arabia",
    "tier": "4",
@@ -4010,6 +4582,15 @@
    "link": "https://www.annahar.com/lebanon/politics/370729/البحرين-تحتج-على-لقا-في-بيروت-وتستدعي-السفير-اللبناني",
    "published": "2026-11-28T15:12:00+00:00",
    "summary": "استدعت وزارة الخارجية البحرينية، اليوم السبت، السفير اللبناني لدى مملكة البحرين هادي هاشم، حيث استقبله السفير الشيخ عبدالله بن علي آل خليفة مدير عام العلاقات الثنائية، وسلّمه مذكرة احتجاج رسمية على انعقاد لقاء في بيروت تضمّن ادعاءات باطلة وتصريحات مسيئة لمملكة البحرين وسلطتها القضائية.وأكد مدير عام العلاقات الثنائية رفض مملكة البحرين القاطع لما صدر في هذا اللقاء باعتباره تدخلاً سافراً في شؤونها ال"
+  },
+  {
+   "source": "Arise News",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Shettima: Atiku, Peter Obi Not Contesting To Win Election, But To Make Money",
+   "link": "https://www.arise.tv/shettima-atiku-peter-obi-not-contesting-to-win-election-but-to-make-money/",
+   "published": "2026-11-28T15:08:18+00:00",
+   "summary": "Kashim Shettima accuses Atiku Abubakar and Peter Obi of pursuing presidential ambitions to make money and cause mischief after losing elections."
   },
   {
    "source": "Evening Standard",
@@ -4039,6 +4620,15 @@
    "summary": "يرتفع القلق من منسوب التفلت الأمني في لبنان، بدءاً بعمليات السلب في شوارع بيروت إلى الاشتباكات المسلّحة في الضاحية الجنوبية وبعلبك شرق البلاد."
   },
   {
+   "source": "Arise News",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Lagos Sinking Faster Than Expected As New Satellite Data Reveals Rising Flood Risks In African Cities",
+   "link": "https://www.arise.tv/lagos-sinking-faster-than-expected-as-new-satellite-data-reveals-rising-flood-risks-in-african-cities/",
+   "published": "2026-11-28T15:00:12+00:00",
+   "summary": "New satellite research finds Lagos sinking faster than expected, raising concerns about flooding, sea-level rise and millions of people."
+  },
+  {
    "source": "Evening Standard",
    "country": "United Kingdom",
    "tier": "2",
@@ -4066,15 +4656,6 @@
    "summary": "The Ministry of Education has issued guidelines for the use of artificial intelligence tools in completing school assignments and projects. It stressed that students should not directly copy answers produced by smart applications. Instead, they should use them to support learning, brainstorming, revision and practice in a way that preserves independent thinking, enhances academic integrity and ens"
   },
   {
-   "source": "Al Jazeera",
-   "country": "Qatar",
-   "tier": "2",
-   "title": "Violence erupts at anti-government protests in Albania",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-   "published": "2026-11-28T14:57:51+00:00",
-   "summary": "Violence erupts at anti-government protests in Albania"
-  },
-  {
    "source": "Metro",
    "country": "United Kingdom",
    "tier": "2",
@@ -4084,6 +4665,15 @@
    "summary": ""
   },
   {
+   "source": "Arise News",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "ISWAP Uses Financial Incentives To Recruit Fighters, Sustain Attacks On Nigerian Military Bases, Report Says",
+   "link": "https://www.arise.tv/iswap-uses-financial-incentives-to-recruit-fighters-sustain-attacks-on-nigerian-military-bases-report-says/",
+   "published": "2026-11-28T14:55:15+00:00",
+   "summary": "ISWAP uses financial incentives to recruit fighters, retain members and sustain attacks on Nigerian troops and military bases, according to a new report."
+  },
+  {
    "source": "El Diario",
    "country": "Spain",
    "tier": "2",
@@ -4091,15 +4681,6 @@
    "link": "https://www.eldiario.es/aragon/politica/pelea-nocturna-jaca-edil-vox-involucrada-salda-denuncias-cruzadas-detenida-agredirla_1_13701423.html",
    "published": "2026-11-28T14:51:00+00:00",
    "summary": "La Policía Nacional arrestó a una joven de 22 años por presuntos delitos de odio y lesiones tras golpear a la concejala Marta Moreno en la zona de ocio\n        La Polic&iacute;a Nacional detuvo en la madrugada de este s&aacute;bado en Jaca (Huesca) a una joven de 22 a&ntilde;os por presuntos delitos de odio y lesiones, tras una pelea en la v&iacute;a p&uacute;blica en la que result&oacute; herida"
-  },
-  {
-   "source": "Al Jazeera",
-   "country": "Qatar",
-   "tier": "2",
-   "title": "Albania police, protesters clash as thousands rally against the government",
-   "link": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
-   "published": "2026-11-28T14:50:01+00:00",
-   "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama."
   },
   {
    "source": "Cumhuriyet",
@@ -4145,15 +4726,6 @@
    "link": "https://www.cumhuriyet.com.tr/ekonomi/changpeng-zhao-dan-carpici-yapay-zeka-uyarisi-6-aylik-saldiriyi-1-gunde-yaptilar-2560237",
    "published": "2026-11-28T14:45:00+00:00",
    "summary": "Binance Kurucu Ortağı Changpeng Zhao, Bangkok’ta düzenlenen Binance Blokzincir Haftası’nda çarpıcı açıklamalarda bulundu. Borsada 6,3 milyar dolarlık kayba yol açan saldırının yapay zeka desteğiyle 1 günde hazırlandığını belirten Zhao, kolluk kuvvetleriyle işbirliği içinde küresel bir \"sektör güvenlik ittifakı\" kurulması için görüşmeler yürüttüğünü açıkladı."
-  },
-  {
-   "source": "15min",
-   "country": "Lithuania",
-   "tier": "2",
-   "title": "Albanijoje kaukėti jaunuoliai užpuolė valdžios pastatus: policija naudojo pipirines dujas ir vandens patrankas",
-   "link": "https://www.15min.lt/naujiena/aktualu/pasaulis/albanijos-policija-tiranoje-susireme-su-protestuotojais-pries-vyriausybe-57-2816780?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "published": "2026-11-28T14:44:03+00:00",
-   "summary": "Albanijos policija šeštadienį Tiranoje prieš protestuotojus panaudojo ašarines dujas ir vandens patrankas, kai kaukėti protesto prieš vyriausybę dalyviai užpuolė valdžios pastatus, mažiausiai vieną iš jų padegė ir susirėmė su pareigūnais."
   },
   {
    "source": "L'Obs",
@@ -4282,15 +4854,6 @@
    "summary": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"terrorists\". The Friday night strike in Gaza City drew swift condemnation from the head of the UN's World Health Organization and came despite a ceasefire in the war-shattered Palestinian territory."
   },
   {
-   "source": "Sabq",
-   "country": "Saudi Arabia",
-   "tier": "4",
-   "title": "احتجاجات ألبانيا تتصاعد بالعنف ومطالب باستقالة رئيس الوزراء راما",
-   "link": "https://sabq.org/article/wj5vqhr",
-   "published": "2026-11-28T14:30:00+00:00",
-   "summary": "اندلعت أعمال عنف في تيرانا خلال مظاهرة مناهضة للحكومة دعا إليها الطلاب بمناسبة عيد الاستقلال، وألقى محتجون الحجارة والزجاجات الحارقة على الشرطة التي ردت بمدافع المياه والغاز المسيل للدموع، مطالبين باستقالة رئيس الوزراء إيدي راما."
-  },
-  {
    "source": "Gazeta Wyborcza",
    "country": "Poland",
    "tier": "2",
@@ -4327,6 +4890,15 @@
    "summary": "Jest decyzja sądu apelacyjnego ws. protestu przed TK"
   },
   {
+   "source": "Arise News",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Russia Says It Intercepted More Than 1,200 Ukrainian Drones Overnight",
+   "link": "https://www.arise.tv/russia-says-it-intercepted-more-than-1200-ukrainian-drones-overnight/",
+   "published": "2026-11-28T14:23:39+00:00",
+   "summary": "Moscow reports large-scale attacks as both sides intensify aerial operations in the war."
+  },
+  {
    "source": "Cumhuriyet",
    "country": "Turkey",
    "tier": "4",
@@ -4361,6 +4933,15 @@
    "link": "https://www.cumhuriyet.com.tr/turkiye/haluk-levent-ve-mika-can-raun-un-instagram-hesaplari-turkiye-den-gorunmez-kilindi-2560230",
    "published": "2026-11-28T14:20:00+00:00",
    "summary": "İfade Özgürlüğü Derneği (İFÖD), Ahbap Derneği'nin kurucusu Haluk Levent ve sosyal medya fenomeni Mika Can Raun'un milyonlarca takipçili Instagram hesaplarının, Siber Güvenlik Başkanlığı'nın yasal talebi doğrultusunda Türkiye'den görünmez kılındığını duyurdu."
+  },
+  {
+   "source": "Arise News",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Afghanistan School Explosion Kills Seven Students, Injures More Than 90",
+   "link": "https://www.arise.tv/afghanistan-school-explosion-kills-seven-students-injures-more-than-90/",
+   "published": "2026-11-28T14:16:52+00:00",
+   "summary": "Authorities suspect explosives stored by mining companies may have caused the blast in Kunar Province."
   },
   {
    "source": "Daily Nation",
@@ -4417,10 +4998,19 @@
    "summary": "The mother of a little girl who was stabbed outside her school in Dublin three years ago has said \"there is no closure\", following the life sentence handed down to the man who attacked her."
   },
   {
+   "source": "Arise News",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Uganda Begins Africa’s First mRNA Trial For Ebola Vaccine",
+   "link": "https://www.arise.tv/uganda-begins-africas-first-mrna-trial-for-ebola-vaccine/",
+   "published": "2026-11-28T14:10:02+00:00",
+   "summary": "Trial will test an experimental vaccine against the Ebola strain behind an outbreak in neighbouring DRC."
+  },
+  {
    "source": "Sky News",
    "country": "United Kingdom",
    "tier": "2",
-   "title": "Man arrested on suspicion of murdering 16-year-old girl was on police bail, Sky News understands",
+   "title": "Man held on suspicion of murdering 16-year-old girl was on police bail, Sky News understands",
    "link": "https://news.sky.com/story/man-arrested-on-suspicion-of-murdering-16-year-old-girl-in-east-london-13617507",
    "published": "2026-11-28T14:09:00+00:00",
    "summary": "A man arrested on suspicion of murdering a 16-year-old girl in east London was on bail at the time of the alleged attack, Sky News understands."
@@ -4453,13 +5043,13 @@
    "summary": "Iraola, in his first season at Anfield, praised Isak's performance during last week's 4-0 humbling of Manchester United, which lifted Liverpool to fourth in the table, as well as his display in Belgium."
   },
   {
-   "source": "This Day",
+   "source": "Arise News",
    "country": "Nigeria",
    "tier": "3",
-   "title": "2027 Election: INEC Reaffirms Readiness, Successfully Conducts Mock Poll in Plateau",
-   "link": "https://www.thisdaylive.com/2026/11/28/2027-election-inec-reaffirms-readiness-successfully-conducts-mock-poll-in-plateau/",
-   "published": "2026-11-28T13:59:43+00:00",
-   "summary": "Yemi Kosoko in Jos The Independent National Electoral Commission (INEC) has reiterated its commitment to conducting free, credible, inclusive and transparent elections in 2027, following the successful conduct of a"
+   "title": "Thousands Protest Rising Electricity Bills And Cost Of Living In Puerto Rico",
+   "link": "https://www.arise.tv/thousands-protest-rising-electricity-bills-and-cost-of-living-in-puerto-rico/",
+   "published": "2026-11-28T13:59:09+00:00",
+   "summary": "Demonstrators blame unreliable power services and rising expenses for worsening living conditions."
   },
   {
    "source": "Daily Nation",
@@ -4469,6 +5059,15 @@
    "link": "https://nation.africa/kenya/news/miguna-seeks-sh24m-legal-costs-from-matiang-i-kinoti-over-deportation-5687820",
    "published": "2026-11-28T13:56:56+00:00",
    "summary": "It stemmed from a petition he filed after the 2018 arrest at his Runda home."
+  },
+  {
+   "source": "Arise News",
+   "country": "Nigeria",
+   "tier": "3",
+   "title": "Drones Swarmed US Air Base In Britain, Personnel Told To Take Cover",
+   "link": "https://www.arise.tv/drones-swarmed-us-air-base-in-britain-personnel-told-to-take-cover/",
+   "published": "2026-11-28T13:47:59+00:00",
+   "summary": "Newly reported details reveal suspected unauthorised drone activity at RAF Lakenheath earlier this month."
   },
   {
    "source": "Al-Monitor Iraq",
@@ -4498,15 +5097,6 @@
    "summary": "The targeted operation was aimed at addressing rising incidents of agricultural theft, particularly the stealing of pineapples from commercial farms."
   },
   {
-   "source": "Al Jazeera",
-   "country": "Qatar",
-   "tier": "2",
-   "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-   "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-   "published": "2026-11-28T13:42:53+00:00",
-   "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war."
-  },
-  {
    "source": "The Citizen",
    "country": "South Africa",
    "tier": "2",
@@ -4514,15 +5104,6 @@
    "link": "https://www.citizen.co.za/news/albertinia-wildfire-r325-reopens-as-crews-protect-all-structures-near-gourits-river/",
    "published": "2026-11-28T13:41:41+00:00",
    "summary": "Motorists were urged to follow the instructions of traffic officials along the R325."
-  },
-  {
-   "source": "ABC",
-   "country": "Spain",
-   "tier": "2",
-   "title": "Las pensiones subirán un 3,5% y la factura anual se elevará en casi 17.000 millones",
-   "link": "https://www.abc.es/economia/cuentas-corrientes/pensiones-subiran-factura-anual-subira-17000-millones-20261128023333-nt.html",
-   "published": "2026-11-28T13:41:38+00:00",
-   "summary": "El Gobierno ha anunciado a bombo y platillo la revalorización de las pensiones para 2027, la medida con mayor impacto en las cuentas públicas que deberá gestionar el próximo Ejecutivo tras conjurarse tres circunstancias récord que derivan en un impacto económico también histórico: a la propia subida de las prestaciones se suma la mayor incorporación de jubilados al sistema en el último año y la cu"
   },
   {
    "source": "RMF24",
@@ -4559,15 +5140,6 @@
    "link": "https://cyprus-mail.com/2026/11/28/the-cyclist-turning-nicosias-streets-into-data",
    "published": "2026-11-28T13:30:00+00:00",
    "summary": "Every Thursday evening in Nicosia, a group of cyclists rolls through the city with one unwritten rule: the ride must end with a beer. It’s a social ride first and foremost, designed for people who have never felt confident on a bike, that has developed into a growing community of riders quietly changing how Cypriots [&#8230;]"
-  },
-  {
-   "source": "Observador",
-   "country": "Portugal",
-   "tier": "2",
-   "title": "Natal. Sindicatos ameaçam com greve nos aeroportos de Paris",
-   "link": "https://observador.pt/2026/11/28/sindicatos-ameacam-com-greve-nos-aeroportos-de-paris-junto-ao-natal/",
-   "published": "2026-11-28T13:29:59+00:00",
-   "summary": "As duas organizações sindicais exigem um aumento de 20% do subsídio de transporte casa-trabalho que os trabalhadores recebem, bem como a concessão de um subsídio de combustível no valor de 1.000 euros"
   },
   {
    "source": "Altaveu",
@@ -4624,15 +5196,6 @@
    "summary": "Voters in Spain prepared to deliver their verdict on Socialist Prime Minister Pedro Sanchez in an election predicted to hand victory to conservatives and the far right."
   },
   {
-   "source": "Cumhuriyet",
-   "country": "Turkey",
-   "tier": "4",
-   "title": "'Daltonlar' soruşturmasında yeni gelişme: 15 şüpheliye tutuklama talebi",
-   "link": "https://www.cumhuriyet.com.tr/turkiye/daltonlar-sorusturmasinda-yeni-gelisme-15-supheliye-tutuklama-talebi-2560211",
-   "published": "2026-11-28T13:10:00+00:00",
-   "summary": "Daltonlar silahlı suç örgütü mensuplarının Alman gazetecilerle röportaj yaptığı görüntüler üzerine başlatılan soruşturmada, farklı tarihlerde yakalanan toplam 15 şüpheli gözaltına alındı. Şüphelilerin tamamı tutuklama talebiyle nöbetçi sulh ceza hakimliğine sevk edildi."
-  },
-  {
    "source": "Daily Mail",
    "country": "United Kingdom",
    "tier": "2",
@@ -4667,6 +5230,15 @@
    "link": "https://aawsat.com/node/5346604",
    "published": "2026-11-28T13:01:27+00:00",
    "summary": "استهدفت غارة جوية في بورما، السبت، منزلاً يشهد مراسم زفاف، بحسب شاهد عيان تحدث عن سقوط 17 قتيلاً، في حين أظهرت صور مقتل 6 أشخاص على الأقل."
+  },
+  {
+   "source": "La Stampa",
+   "country": "Italy",
+   "tier": "2",
+   "title": "Napoli, arsenale segreto a casa della nonna: fucili pistole e bombe a mano sotto il letto",
+   "link": "https://www.lastampa.it/cronaca/2026/11/28/video/napoli-arsenale-bomba-arrestati-nonna-nipote-15812423/",
+   "published": "2026-11-28T12:59:00+00:00",
+   "summary": "Diciotto pistole, quattro fucili, centinaia di munizioni e una bomba a mano: è il materiale sequestrato dalla Polizia di Stato in un’abitazione ai Ponti Rossi, a Napoli. Durante la perquisizione, gli agenti hanno trovato anche giubbotti antiproiettili, tre maschere realistiche in gomma, oltre 25 chili di hashish e 765 grammi di cocaina. Arrestati una donna di 68 anni e il nipote di 19: sono accus"
   },
   {
    "source": "TASS",
@@ -4759,15 +5331,6 @@
    "summary": "Radomir Saičić, professore di chimica, devoto ortodosso e sostenitore delle proteste studentesche, mette d&rsquo;accordo destra e sinistra. Favorito alle elezioni del 27 dicembre, &egrave; intransigente sul Kosovo, contrario alle sanzioni alla Russia e cauto sull&rsquo;adesione all&rsquo;Ue. La sua vera sfida sar&agrave; restituire alla presidenza il ruolo di garanzia stravolto da Vučić"
   },
   {
-   "source": "Radar News",
-   "country": "Sudan",
-   "tier": "4",
-   "title": "Incêndio destrói armazém de reciclagem em Eunápolis e bombeiros impedem que fogo chegue às casas vizinhas",
-   "link": "https://radar.news/incendio-destroi-armazem-de-reciclagem-em-eunapolis-e-bombeiros-impedem-que-fogo-chegue-as-casas-vizinhas/",
-   "published": "2026-11-28T12:27:24+00:00",
-   "summary": "Ninguém ficou ferido. A equipe foi chamada pouco antes das 20h e encerrou a ocorrência às 2h17, após o rescaldo"
-  },
-  {
    "source": "Times of Oman",
    "country": "Oman",
    "tier": "3",
@@ -4813,15 +5376,6 @@
    "summary": "Με μια χιουμοριστική ανάρτηση στο Facebook, οι αστυνομικοί στην Πενσιλβάνια «προειδοποιούν» τους κατοίκους ότι ο γνωστός ήρωας επέστρεψε για να καταστρέψει τα Χριστούγεννα"
   },
   {
-   "source": "This Day",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "INEC Reaffirms Readiness for 2027 Polls, Successfully Conducts Mock Poll in Plateau",
-   "link": "https://www.thisdaylive.com/2026/11/28/inec-reaffirms-readiness-for-2027-polls-successfully-conducts-mock-poll-in-plateau/",
-   "published": "2026-11-28T12:05:10+00:00",
-   "summary": "Yemi Kosoko in Jos&#160; The Independent National Electoral Commission (INEC) has reiterated its commitment to conducting free, credible, inclusive and transparent elections in 2027, following the successful conduct of a"
-  },
-  {
    "source": "Vatican Media",
    "country": "Vatican City",
    "tier": "2",
@@ -4847,15 +5401,6 @@
    "link": "https://www.thejournal.ie/parnell-square-attack-mother-speaks-after-sentencing-7241306-Nov2026/",
    "published": "2026-11-28T11:57:23+00:00",
    "summary": "‘She was… she still is a character, but she was a character. She was so empathetic.’"
-  },
-  {
-   "source": "Metro",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "JoJo Siwa’s mum shares sly dig at Chris Hughes after couple ‘split’",
-   "link": "https://metro.co.uk/2026/11/28/jojo-siwas-mum-shares-sly-dig-chris-hughes-couple-split-29826128/",
-   "published": "2026-11-28T11:52:37+00:00",
-   "summary": ""
   },
   {
    "source": "El Diario",
@@ -4901,15 +5446,6 @@
    "link": "https://www.zdg.md/stiri/live-text-incendiu-in-regiunea-rostov-dupa-mai-multe-atacuri-ucrainene-asupra-unei-rafinarii-a-fost-atacata-si-o-statie-de-pompare-a-petrolului-din-regiunea-samara-razboi-in-ucraina-ziua-1739/",
    "published": "2026-11-28T11:47:00+00:00",
    "summary": "UPDATE 13:47 Forțele Armate ale Ucrainei au atacat, în noaptea de vineri spre sâmbătă, rafinăria de petrol Novoshahtinsk, din regiunea Rostov, și o stație de pompare a petrolului din regiunea Samara, potrivit Currenttime.tv. În urma atacului cu drone asupra rafinăriei Novoshahtinsk, în regiunea Rostov, a izbucnit un incendiu. Potrivit analiștilor OSINT de la publicația Astra,..."
-  },
-  {
-   "source": "Metro",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Paul Merson urges Mikel Arteta to drop £65m Arsenal star for Man City clash",
-   "link": "https://metro.co.uk/2026/11/28/paul-merson-urges-mikel-arteta-drop-arsenal-star-man-city-clash-29824477/",
-   "published": "2026-11-28T11:46:33+00:00",
-   "summary": ""
   },
   {
    "source": "SANA",
@@ -4966,15 +5502,6 @@
    "summary": "KABUL: At least 10 people were killed and more than 110 others injured in an explosion near a school in eastern Afghanistan's Kunar province on Saturday,..."
   },
   {
-   "source": "This Day",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "Nnaji Unveils Manifesto, Prioritises Open Governance, Job Creation",
-   "link": "https://www.thisdaylive.com/2026/11/28/nnaji-unveils-manifesto-prioritises-open-governance-job-creation/",
-   "published": "2026-11-28T11:36:19+00:00",
-   "summary": "Gideon Arinze in Enugu The Peoples Democratic Party (PDP) governorship candidate in Enugu State, Chief Uche Nnaji, has unveiled his manifesto ahead of the 2027 governorship election, prioritising job creation,"
-  },
-  {
    "source": "Nice-Matin Monaco",
    "country": "Monaco",
    "tier": "2",
@@ -4991,15 +5518,6 @@
    "link": "https://libyaherald.com/2026/11/heavy-overnight-rain-in-tripoli-and-western-libya-lead-to-flooding-of-roads-homes-and-commercial-premises/",
    "published": "2026-11-28T11:31:00+00:00",
    "summary": "Heavy overnight rain in Tripoli and western Libya have led to many roads, homes and commercial premises flooding.Road closures and flooded roads, home..."
-  },
-  {
-   "source": "Sky News",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Police arrest 33 people in child sexual exploitation investigation",
-   "link": "https://news.sky.com/story/33-people-arrested-in-child-sexual-exploitation-investigation-in-southampton-13617451",
-   "published": "2026-11-28T11:27:00+00:00",
-   "summary": "Police investigating suspected child sexual exploitation involving \"men who were in contact with teenage girls\" in Southampton have made dozens of arrests."
   },
   {
    "source": "France 24",
@@ -5099,15 +5617,6 @@
    "link": "https://lovinmalta.com/news/sports-direct-employees-share-their-side-of-the-story-following-black-friday-fight/",
    "published": "2026-11-28T11:06:32+00:00",
    "summary": "A Sports Direct employee and the mother of a worker allegedly assaulted during a Black Friday fight inside the Qormi store have taken to social media to share their accounts of the incident, following the circulation of footage online. Both expressed concern over the safety of employees at their workplace, insisting that staff were simply &hellip; Continued\n•"
-  },
-  {
-   "source": "Adevarul",
-   "country": "Romania",
-   "tier": "2",
-   "title": "BOMBĂ în mercato de iarnă: Becali îl cere pe Alexandru Mitriță la FCSB. Cum vrea să-l „ademenească” pe mijlocaș în Capitală",
-   "link": "https://adevarul.ro/sport/bomba-in-mercato-de-iarna-becali-il-cere-pe-2575175.html",
-   "published": "2026-11-28T11:03:10+00:00",
-   "summary": "Alexandru Mitriță ar putea reveni în prim-planul fotbalului românesc, după ce Gigi Becali l-a trecut pe lista de transferuri a FCSB."
   },
   {
    "source": "TASS",
@@ -5218,6 +5727,15 @@
    "summary": "The Ukrainian armed forces struck a residential area of detached houses"
   },
   {
+   "source": "La Stampa",
+   "country": "Italy",
+   "tier": "2",
+   "title": "Askatasuna occupa una bocciofila abbandonata: “Ci riappropriamo di una sede”. Marrone: “Sgombero immediato”",
+   "link": "https://www.lastampa.it/torino/2026/11/28/news/corteo_carovita_guerra_percorso-15812366/",
+   "published": "2026-11-28T10:52:00+00:00",
+   "summary": "Ottavo sabato di proteste, nel pomeriggio il blitz nella struttura di parco Michelotti. La Circoscrizione: «Siamo contrari, via subito»"
+  },
+  {
    "source": "TASS",
    "country": "Russia",
    "tier": "4",
@@ -5225,15 +5743,6 @@
    "link": "https://tass.com/emergencies/2226381",
    "published": "2026-11-28T10:51:41+00:00",
    "summary": "No one was injured"
-  },
-  {
-   "source": "Kleine Zeitung",
-   "country": "Austria",
-   "tier": "2",
-   "title": "Tote bei Explosion nahe Schule in Afghanistan",
-   "link": "https://www.kleinezeitung.at/artikel/41500628/tote-bei-explosion-nahe-schule-in-afghanistan",
-   "published": "2026-11-28T10:50:30+00:00",
-   "summary": "Bei einer Explosion in der Nähe einer Schule in der afghanischen Provinz Kunar sind mindestens sieben Kinder ums Leben gekommen. 99 weitere Schüler seien bei..."
   },
   {
    "source": "Irish Independent",
@@ -5288,24 +5797,6 @@
    "link": "https://www.newsweek.pl/swiat/brytyjczycy-uderzaja-w-rosje-i-chiny-kulisy-tajnej-cyberwojny-ujawnione/m62w4hm",
    "published": "2026-11-28T10:39:27+00:00",
    "summary": "Cyberwojna już trwa. Jest prowadzona po cichu, bez wypowiedzenia wojny i niemal całkowicie poza kontrolą opinii publicznej. Rządy niechętnie przyznają się do operacji wymierzonych w swoich przeciwników, a tym bardziej nie ujawniają ich szczegółów. Teraz jeden z najwyższych rangą brytyjskich dowódców przerwał tę zmowę milczenia: Wielka Brytania prowadzi ofensywne operacje cybernetyczne przeciwko Ro"
-  },
-  {
-   "source": "El Confidencial",
-   "country": "Spain",
-   "tier": "2",
-   "title": "Dos heridos al caer su coche al río para esquivar una manada de jabalíes en Erro",
-   "link": "https://www.elconfidencial.com/espana/2026-11-28/accidente-coche-rio-elorz-jabalies-1tna-1tps_4474737/",
-   "published": "2026-11-28T10:36:00+00:00",
-   "summary": "El operativo movilizó a bomberos, una ambulancia y la Guardia Civil; cuatro ocupantes fueron rescatados y varios trasladados al hospital"
-  },
-  {
-   "source": "BBC News",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-11-28T10:34:58+00:00",
-   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
   },
   {
    "source": "France 24",
@@ -5623,15 +6114,6 @@
    "summary": "Armata americană a interceptat aproximativ șase drone care au survolat, în această lună, baza militară britanică RAF Lakenheath, utilizată de Forțele Aeriene ale SUA. Iranul este suspectat că ar avea legătură cu incidentul, potrivit Agerpres, care citează Financial Times și Reuters. Baza militară RAF Lakenheath este situată în comitatul Suffolk, în estul Angliei."
   },
   {
-   "source": "Shehab News",
-   "country": "Palestine",
-   "tier": "4",
-   "title": "تونس تلغي حفل شيمين بادي على خلفية مواقفها المؤيدة لـ\"إسرائيل\"",
-   "link": "https://shehabnews.net/ar/post?id=170834&slug=%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D9%84%D8%BA%D9%8A-%D8%AD%D9%81%D9%84-%D8%B4%D9%8A%D9%85%D9%8A%D9%86-%D8%A8%D8%A7%D8%AF%D9%8A-%D8%B9%D9%84%D9%89-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-%D9%85%D9%88%D8%A7%D9%82%D9%81%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%A4%D9%8A%D8%AF%D8%A9-%D9%84%D9%80%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-   "published": "2026-11-28T08:25:11+00:00",
-   "summary": "ألغت تونس حفل المغنية الفرنسية من أصول جزائرية شيمين بادي، عقب حملة احتجاج قادتها جهات مناهضة للتطبيع، رفضاً لاستضافتها بسبب مواقف سابقة مؤيدة لـ\"إسرائيل\" ورفضها دعوات المقاطعة الثقافية."
-  },
-  {
    "source": "Citizen Digital",
    "country": "Kenya",
    "tier": "3",
@@ -5657,15 +6139,6 @@
    "link": "https://www.dn.se/varlden/vittnesmal-franska-kvinnor-far-mensproblem-av-targas/",
    "published": "2026-11-28T08:11:12+00:00",
    "summary": "Tusentals kvinnor berättar att de fått gynekologiska besvär efter att ha utsatts för tårgas under de franska protesterna i höstas, skriver The Guardian. Det finns inga vetenskapliga belägg för sådana samband, men nu efterfrågas mer forskning av aktivister."
-  },
-  {
-   "source": "This Day",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "Stakeholders Urge Men to Prioritise Family, Health, Values Above Wealth",
-   "link": "https://www.thisdaylive.com/2026/11/28/stakeholders-urge-men-to-prioritise-family-health-values-above-wealth/",
-   "published": "2026-11-28T08:07:36+00:00",
-   "summary": "Business leaders, military officers, medical professionals and traditional rulers have called on men to prioritise their physical and mental health, family responsibilities and personal values while pursuing professional and financial"
   },
   {
    "source": "Il Giornale",
@@ -5938,13 +6411,13 @@
    "summary": "Daudzas Eiropas valstis pēdējos mēnešos ir pārņēmuši plaši iedzīvotāju protesti, kuru priekšgalā ir jauni cilvēki. Viņi iziet ielās, lai pievērstu uzmanību tam, ka dārdzības un citu sociālekonomisku problēmu dēļ jauniešiem ir arvien grūtāk uzsākt patstāvīgu dzīvi."
   },
   {
-   "source": "Cotidianul",
-   "country": "Romania",
+   "source": "La Stampa",
+   "country": "Italy",
    "tier": "2",
-   "title": "Percheziții de amploare ale Parchetului European în Belgia și România. Mai multe proprietăți din Iași, puse sub sechestru",
-   "link": "https://www.cotidianul.ro/perchezitii-de-amploare-ale-parchetului-european-in-belgia-si-romania-mai-multe-proprietati-din-iasi-puse-sub-sechestru/",
-   "published": "2026-11-28T06:36:35+00:00",
-   "summary": "Instituția condusă de Laura Codruța Kovesi a dispus perchezitionare amai multor adrese din România și de pe teritoriul Belgiei într-un dosar de fraudă de 1,1 milioane de euro cu fonduri europene.\nThe post Percheziții de amploare ale Parchetului European în Belgia și România. Mai multe proprietăți din Iași, puse sub sechestru appeared first on Cotidianul RO."
+   "title": "Svolta nel giallo dei tre cacciatori uccisi a Messina: dopo 10 mesi arrestato l’unico superstite",
+   "link": "https://www.lastampa.it/cronaca/2026/11/28/news/svolta_nel_giallo_dei_tre_cacciatori_uccisi_a_messina_dopo_10_mesi_arrestato_l_unico_superstite-15812214/",
+   "published": "2026-11-28T06:38:00+00:00",
+   "summary": "Secondo gli investigatori un colpo sparato per errore avrebbe innescato una carneficina: ecco la ricostruzione dei fatti"
   },
   {
    "source": "TASS",
@@ -6035,465 +6508,6 @@
    "link": "https://iol.co.za/news/crime-and-courts/2026-11-28-child-two-month-old-girl-die-in-geldenhuis-shack-fire/",
    "published": "2026-11-28T06:27:00+00:00",
    "summary": "A child and a two-month-old baby girl were found dead after a one-roomed shack caught fire in Geldenhuis, Ekurhuleni, in the early hours of Saturday."
-  },
-  {
-   "source": "Capital.gr",
-   "country": "Greece",
-   "tier": "2",
-   "title": "Financial Times: Δυνάμεις των ΗΠΑ απώθησαν έξι drones κοντά σε βάση της RAF",
-   "link": "https://www.capital.gr/diethni/4032571/financial-times-dunameis-ton-ipa-apothisan-exi-drones-konta-se-basi-tis-raf/",
-   "published": "2026-11-28T06:14:00+00:00",
-   "summary": "Πλησίαζαν μαζικά τη βρετανική στρατιωτική βάση στο Λέικενχιθ."
-  },
-  {
-   "source": "La Libre",
-   "country": "Belgium",
-   "tier": "2",
-   "title": "Plongée dans le malaise de l’ULB : autocensure, “mise sous surveillance”, pressions militantes, soupçons d’antisémitisme…",
-   "link": "https://www.lalibre.be/belgique/politique-belge/2026/11/28/plongee-dans-le-malaise-de-lulb-autocensure-mise-sous-surveillance-pressions-militantes-soupcons-dantisemitisme-77DOYFMSTRB7DLCT5SXWIDKASE/",
-   "published": "2026-11-28T06:08:19+00:00",
-   "summary": "L’affaire Éric Muraille ravive un débat qui couve depuis des années à l’Université libre de Bruxelles. Les valeurs historiques de l’institution sont-elles en péril ? Plusieurs professeurs dressent un constat sévère de l’évolution de leur alma mater et de son rapport au libre examen. Enquête.   ..."
-  },
-  {
-   "source": "The Scotsman",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Former government minister broke lobbying rules by trying to influence MSP",
-   "link": "https://www.scotsman.com/news/politics/former-government-minister-broke-lobbying-rules-by-trying-to-bully-msp-9377543",
-   "published": "2026-11-28T06:00:19+00:00",
-   "summary": "Holyrood’s standards committee has recommended Salmon Scotland be formally censured for the breach."
-  },
-  {
-   "source": "Evening Standard",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Inside the new London Museum: From smashed The Clash guitar to the Whitechapel fatberg",
-   "link": "https://www.standard.co.uk/news/london/museum-smithfield-first-look-london-mayor-sadiq-khan-culture-b1306688.html",
-   "published": "2026-11-28T06:00:13+00:00",
-   "summary": "The Standard took an early look inside London’s spectacular new £437 million attraction"
-  },
-  {
-   "source": "The Irish Times",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "Jackie McDonald and a paramilitary putsch: The ousting of veteran UDA leader in Belfast",
-   "link": "https://www.irishtimes.com/ireland/2026/11/28/jackie-mcdonald-and-a-paramilitary-putsch-the-ousting-of-veteran-uda-leader-in-belfast/",
-   "published": "2026-11-28T06:00:01+00:00",
-   "summary": "With the former ‘brigadier’ in south Belfast removed, loyalism could face ‘a continued Balkanisation’"
-  },
-  {
-   "source": "The Irish Times",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "Sean Edogbo set for Cork Con debut in AIL clash with Lansdowne",
-   "link": "https://www.irishtimes.com/sport/rugby/2026/11/28/sean-edogbo-set-for-cork-con-debut-in-ail-clash-with-lansdowne/",
-   "published": "2026-11-28T06:00:01+00:00",
-   "summary": "Terenure lose Oliver Coffey and Sean French to injuries after draw with Old Belvedere"
-  },
-  {
-   "source": "The Scotsman",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Why it’s clear Vladimir Putin failed to learn from Scotland’s greatest military disaster – Iain MacGregor",
-   "link": "https://www.scotsman.com/news/opinion/columnists/why-its-clear-vladimir-putin-failed-to-learn-from-scotlands-greatest-military-disaster-9377877",
-   "published": "2026-11-28T06:00:01+00:00",
-   "summary": "The fundamental errors made by Vladimir Putin and King James IV were psychological, not military"
-  },
-  {
-   "source": "The Irish Times",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "Divebombing seagulls stealing food pose a threat across Dublin. But why are they becoming more aggressive?",
-   "link": "https://www.irishtimes.com/ireland/dublin/2026/11/28/theyre-not-seagulls-theyre-vermin-theyre-scavenger-gulls-the-threat-from-above-in-dublins-skies/",
-   "published": "2026-11-28T06:00:00+00:00",
-   "summary": "Afternoon strollers risk daylight thefts of food from dive-bombing gulls – but wildlife campaigners say blame lies with humans"
-  },
-  {
-   "source": "The Irish Times",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "Inside the week that shook the health service: Bombshell statements and tensions spilling into the open",
-   "link": "https://www.irishtimes.com/health/2026/11/28/a-very-public-sacking-inside-the-week-that-shook-the-health-service/",
-   "published": "2026-11-28T06:00:00+00:00",
-   "summary": "As a week of crisis management draws to a close, the controversy surrounding the HSE is far from over"
-  },
-  {
-   "source": "The Irish Times",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "Solicitor warned by judge over ‘inappropriate’ court dress now considering ‘legal options’",
-   "link": "https://www.irishtimes.com/crime-law/courts/2026/11/28/solicitor-warned-by-judge-over-inappropriate-court-dress-now-considering-legal-options/",
-   "published": "2026-11-28T06:00:00+00:00",
-   "summary": "Aonghus McCarthy says he is weighing his response following his courtroom clash with Judge Andrew Cody"
-  },
-  {
-   "source": "La Libre",
-   "country": "Belgium",
-   "tier": "2",
-   "title": "Lettre ouverte sur l'affaire Eric Muraille (ULB) : liberté académique poignardée, libre examen dévoyé et censure institutionnalisée",
-   "link": "https://www.lalibre.be/belgique/politique-belge/2026/11/28/lettre-ouverte-sur-laffaire-eric-muraille-ulb-liberte-academique-poignardee-libre-examen-devoye-et-censure-institutionnalisee-BKQGOLFBZFH6VHGTDVJ3VOPT5Q/",
-   "published": "2026-11-28T06:00:00+00:00",
-   "summary": "Dans une lettre ouverte, 38 professeurs de l’Université libre de Bruxelles dénoncent le non-renouvellement des charges d’enseignement d’Éric Muraille. Ils accusent les autorités académiques d’avoir cédé aux pressions militantes, au mépris de la liberté académique et du principe du libre examen, et réclament le retrait de cette décision. ..."
-  },
-  {
-   "source": "Gazeta Wyborcza",
-   "country": "Poland",
-   "tier": "2",
-   "title": "Małgorzata Rejmer: Albańczycy protestują, bo nie mają już dokąd uciekać",
-   "link": "https://wyborcza.pl/7,75399,33144246,rejmer-dlaczego-albanskie-piekno-ma-byc-tylko-dla-uprzywilejowanych.html",
-   "published": "2026-11-28T06:00:00+00:00",
-   "summary": "W Albanii pojawiają się głosy, że protesty są walką o prawdziwie europejskie wartości, o których Unia Europejska zapomniała - mówi Małgorzata Rejmer, pisarka i reportażystka, autorka książki o Albanii \"Błoto słodsze niż miód. Głosy komunistycznej Albanii\"."
-  },
-  {
-   "source": "Citizen Digital",
-   "country": "Kenya",
-   "tier": "3",
-   "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-   "link": "https://citizen.digital/article/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza-n394700",
-   "published": "2026-11-28T05:52:59+00:00",
-   "summary": "The Israel Defense Forces (IDF) identified the men, who worked as security guards at the clinic, as Hamas artillery cell commander Moaz Yousef Alitsbach and Ahmed Sufyan Muhammad Ali Abu."
-  },
-  {
-   "source": "IOL News",
-   "country": "South Africa",
-   "tier": "2",
-   "title": "Community rallies to assist Westville dog attack victim, Sizwe Doncabe",
-   "link": "https://iol.co.za/news/south-africa/2026-11-28-community-rallies-to-assist-westville-dog-attack-victim-sizwe-doncabe/",
-   "published": "2026-11-28T05:50:41+00:00",
-   "summary": "As donations to Sizwe Doncabe's BackaBuddy campaign surpass R135,000, another act of kindness has emerged, with Cellucity offering the injured waste picker a cellphone to help him stay connected to his family and legal team."
-  },
-  {
-   "source": "Aftenposten",
-   "country": "Norway",
-   "tier": "2",
-   "title": "Ordfører: Hundrevis av droner på vei mot Moskva skutt ned",
-   "link": "https://www.aftenposten.no/verden/i/WmOLRj/ordfoerer-hundrevis-av-droner-paa-vei-mot-moskva-skutt-ned?utm_medium=rss",
-   "published": "2026-11-28T05:50:24+00:00",
-   "summary": "Russland skjøt ned hundrevis av droner på vei mot Moskva-regionen i løpet av natten, sier…"
-  },
-  {
-   "source": "Aftenposten",
-   "country": "Norway",
-   "tier": "2",
-   "title": "UD-ansatte avslørt på sex-app",
-   "link": "https://www.aftenposten.no/norge/i/dJOkao/ansatte-i-utenriksdepartementet-avsloert-paa-sex-app?utm_medium=rss",
-   "published": "2026-11-28T05:47:31+00:00",
-   "summary": "«Cybersex». «BBW». «Mature (Over 50)». På nettstedet AdultFriendFinder finner du mer enn bare voksne…"
-  },
-  {
-   "source": "Irish Examiner",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "Cork woman left in €32,000 debt waiting for HSE reimbursement after lipoedema surgery abroad",
-   "link": "https://www.irishexaminer.com/news/munster/arid-41942973.html",
-   "published": "2026-11-28T05:45:00+00:00",
-   "summary": "The HSE says a backlog in its Cross-Border Directive scheme should be cleared by February 2027, leaving patients facing lengthy waits"
-  },
-  {
-   "source": "Yemen Shabab",
-   "country": "Yemen",
-   "tier": "4",
-   "title": "السعودية..اعتراض وتدمير صاروخ \"كروز\" أطلقه الحوثيون باتجاه الرياض",
-   "link": "https://yemenshabab.net/sections/NEWS/Arab/السعودية-اعتراض-وتدمير-صاروخ-كروز-أطلقه-الحوثيون-باتجاه-الرياض",
-   "published": "2026-11-28T05:43:13+00:00",
-   "summary": "أعلن تحالف دعم الشرعية في اليمن، اعتراض وتدمير صاروخ نوع \"كروز\" أطلقته مليشيا الحوثي الإرهابية باتجاه العاصمة السعودية الرياض."
-  },
-  {
-   "source": "Respublika",
-   "country": "Lithuania",
-   "tier": "2",
-   "title": "Vitalijus DIGREVIČIUS: Juodasis penktadienis",
-   "link": "https://www.respublika.lt/lt/naujienos/nuomones_ir_komentarai/isklausyk-respublika/vitalijus-digrevicius-juodasis-penktadienis/",
-   "published": "2026-11-28T05:35:34+00:00",
-   "summary": "Na, Juodasis Penktadienis ne visada turi būti juodas, nusprendžiau trečiadienį ir ėmiau laukti. Be reikalo. Pasirodo, juodasis penktadienis prasideda prieš dvi savaites pirmadienį ir yra jau gerokai įsivažiavęs. Bandydamas susigaudyti suplėšiau kalendorių. Tiek to, tuoj bus naujas."
-  },
-  {
-   "source": "Digi24",
-   "country": "Romania",
-   "tier": "2",
-   "title": "Republica Moldova își modernizează apărarea aeriană cu ajutor german: ce presupune noul sistem antidrone de 20 milioane euro",
-   "link": "https://www.digi24.ro/stiri/externe/republica-moldova-isi-modernizeaza-apararea-aeriana-cu-ajutor-german-ce-presupune-noul-sistem-antidrone-de-20-milioane-euro-4056737",
-   "published": "2026-11-28T05:08:52+00:00",
-   "summary": "Republica Moldova va avea un sistem integrat de supraveghere şi apărare a spaţiului aerian. Achiziţia va fi posibilă cu sprijinului Germaniei, iar valoarea totală a proiectului este de 20 de milioane de euro, bani nerambursabili oferiți de autorităţile de la Berlin, relatează Radio Chișinău."
-  },
-  {
-   "source": "Financial Times",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "US military repelled drones at RAF base",
-   "link": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
-   "published": "2026-11-28T05:00:41+00:00",
-   "summary": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month"
-  },
-  {
-   "source": "La Vanguardia",
-   "country": "Spain",
-   "tier": "2",
-   "title": "Más de nueve millones de bombillas LED iluminan la Navidad en Sevilla",
-   "link": "https://www.lavanguardia.com/local/andalucia/20261128/11695373/mas-nueve-millones-bombillas-led-iluminan-navidad-sevilla.html",
-   "published": "2026-11-28T05:00:00+00:00",
-   "summary": "Forma parte de un dispositivo en la ciudad que se extenderá hasta el próximo 10 de enero"
-  },
-  {
-   "source": "TASS",
-   "country": "Russia",
-   "tier": "4",
-   "title": "West pretends international humanitarian law does not apply to it — Russian envoy",
-   "link": "https://tass.com/politics/2226305",
-   "published": "2026-11-28T04:59:27+00:00",
-   "summary": "Rodion Miroshnik emphasized that no political or military expediency justifies the killing of civilians"
-  },
-  {
-   "source": "The Irish Times",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "The Irish Times books of the year 2026: Critics and authors on their favourite reads",
-   "link": "https://www.irishtimes.com/culture/books/2026/11/28/books-of-the-year-2026-our-critics-and-authors-favourites/",
-   "published": "2026-11-28T04:41:00+00:00",
-   "summary": "From literary fiction to crime, history, biography, sport, music and children’s books, a selection of great recommendations for book lovers"
-  },
-  {
-   "source": "The Citizen",
-   "country": "South Africa",
-   "tier": "2",
-   "title": "Big weddings are out, eloping is in for some couples",
-   "link": "https://www.citizen.co.za/news/big-weddings-are-out-eloping-is-in/",
-   "published": "2026-11-28T04:40:26+00:00",
-   "summary": "Big weddings are out as couples choose eloping and micro-weddings to save money, avoid family drama and celebrate on a smaller scale."
-  },
-  {
-   "source": "Le Monde",
-   "country": "France",
-   "tier": "2",
-   "title": "Le Musée Kanal, à Bruxelles, ouvre enfin ses portes en collaboration avec le Centre Pompidou, après de nombreuses polémiques",
-   "link": "https://www.lemonde.fr/culture/article/2026/11/28/le-musee-kanal-a-bruxelles-ouvre-enfin-ses-portes-en-collaboration-avec-le-centre-pompidou-apres-de-nombreuses-polemiques_6816061_3246.html",
-   "published": "2026-11-28T04:30:08+00:00",
-   "summary": "Malgré un emplacement contesté, une explosion du budget initialement prévu, l’absence de collection et la dépendance aux grands musées, ce nouveau centre contemporain, inauguré samedi, est une réussite qui met Bruxelles sur la carte des grandes institutions culturelles européennes."
-  },
-  {
-   "source": "RTE News",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "MSF condemns Israel strike after two staff killed in Gaza",
-   "link": "https://www.rte.ie/news/middle-east/2026/1128/1600979-israeli-gaza/",
-   "published": "2026-11-28T04:26:26+00:00",
-   "summary": "Doctors Without Borders (MSF) has ⁠voiced outrage after an Israeli drone strike killed two of its staff working as watchmen outside a medical clinic in Gaza."
-  },
-  {
-   "source": "Mail & Guardian",
-   "country": "South Africa",
-   "tier": "2",
-   "title": "From lions to marula trees: AI gives Kruger a new view of its ecolog",
-   "link": "https://mg.co.za/the-green-guardian/2026-11-28-from-lions-to-marula-trees-ai-gives-kruger-a-new-view-of-its-ecolog/",
-   "published": "2026-11-28T04:00:58+00:00",
-   "summary": "A pioneering drone and artificial intelligence survey covering one million hectares of the Kruger National Park is creating a detailed digital twin to transform wildlife and habitat monitoring for generations."
-  },
-  {
-   "source": "Mail & Guardian",
-   "country": "South Africa",
-   "tier": "2",
-   "title": "Malawi’s trafficking fight needs results, not more promises",
-   "link": "https://mg.co.za/thought-leader/2026-11-27-malawi-s-trafficking-fight-needs-results-not-more-promises/",
-   "published": "2026-11-28T04:00:17+00:00",
-   "summary": "Agreements and public campaigns cannot protect vulnerable migrants on their own. Malawi's expanding fight against human trafficking now faces its critical test: turning cross-border deals into tangible protections and successful court convictions."
-  },
-  {
-   "source": "Goteborgs-Posten",
-   "country": "Sweden",
-   "tier": "2",
-   "title": "Susanna Birgersson: Det är skillnad på terror och terror",
-   "link": "https://www.gp.se/asikt-och-debatt/ledare/det-ar-skillnad-pa-terror-och-terror.531c3115-8d28-579d-9768-f263c7f9009a",
-   "published": "2026-11-28T04:00:00+00:00",
-   "summary": "Med IRA gick det att sluta fred. Filosofen Quassim Cassam menar att Hamas mål gör en sådan uppgörelse omöjlig. Det är den tes hans kritiker borde bemöta."
-  },
-  {
-   "source": "Die Presse",
-   "country": "Austria",
-   "tier": "2",
-   "title": "Was zum KI-efeln",
-   "link": "https://www.diepresse.com/41498597/was-zum-ki-efeln",
-   "published": "2026-11-28T04:00:00+00:00",
-   "summary": "Susanne Pöchacker macht sich einen Reim auf Ungereimtheiten der Businesswelt. Diesmal geht es um KI."
-  },
-  {
-   "source": "Times of Oman",
-   "country": "Oman",
-   "tier": "3",
-   "title": "RBI issues new norms for payment banks to tackle money mule accounts, financial frauds from July 2027",
-   "link": "https://timesofoman.com//article/179669-rbi-issues-new-norms-for-payment-banks-to-tackle-money-mule-accounts-financial-frauds-from-july-2027",
-   "published": "2026-11-28T03:41:11+00:00",
-   "summary": "New Delhi: The Reserve Bank of India (RBI) on Friday issued amended Know Your Customer (KYC) directions for payment banks, introducing a uniform, time-bound..."
-  },
-  {
-   "source": "Daily Nation",
-   "country": "Kenya",
-   "tier": "3",
-   "title": "Ruto: Sanctions on Zimbabwe are unfair, unnecessary and unjust",
-   "link": "https://nation.africa/kenya/videos/ruto-sanctions-on-zimbabwe-are-unfair-unnecessary-and-unjust-5687398",
-   "published": "2026-11-28T03:28:43+00:00",
-   "summary": ""
-  },
-  {
-   "source": "This Day",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch",
-   "link": "https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/",
-   "published": "2026-11-28T03:19:15+00:00",
-   "summary": "• Deploys 57,000 new BVAS, upgrades IReV • New eEC8A result sheet to block upload errors, overvoting ·   Declares AI-generated names, photos won’t pass accreditation • 17,676 polling units selected"
-  },
-  {
-   "source": "This Day",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "Fashola: APC Won’t Let Peter Obi Repeat 2023 Lagos Upset",
-   "link": "https://www.thisdaylive.com/2026/11/28/fashola-apc-wont-let-peter-obi-repeat-2023-lagos-upset/",
-   "published": "2026-11-28T03:17:41+00:00",
-   "summary": "*Says party’s scientific polls failed to identify state as battleground *Rejects death penalty for election riggers, seeks stiffer jail terms*Says 11m Nigerians gained electricity under his watch*Blames bureaucracy for stranded"
-  },
-  {
-   "source": "Gulf News",
-   "country": "United Arab Emirates",
-   "tier": "4",
-   "title": "Middle East tensions: Saudi Arabia, Houthis trade strikes targeting capitals, US blockade and Iran claims",
-   "link": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
-   "published": "2026-11-28T03:08:49+00:00",
-   "summary": ""
-  },
-  {
-   "source": "This Day",
-   "country": "Nigeria",
-   "tier": "3",
-   "title": "Uduere Killings: Omo-Agege Denies Police Invitation, Police Arrest Egbo",
-   "link": "https://www.thisdaylive.com/2026/11/28/uduere-killings-omo-agege-denies-police-invitation-police-arrest-egbo/",
-   "published": "2026-11-28T03:06:22+00:00",
-   "summary": ".CSO decries rising political violence ahead of 2027 elections Sylvester Idowu in Warri and Linus Aleke in Abuja The former Deputy President of the Senate, Senator Ovie Omo-Agege, has denied"
-  },
-  {
-   "source": "TASS",
-   "country": "Russia",
-   "tier": "4",
-   "title": "Ukrainian forces lose over 210 troops in 24 hours from Battlegroup West actions",
-   "link": "https://tass.com/defense/2226291",
-   "published": "2026-11-28T02:47:57+00:00",
-   "summary": "The battlegroup destroyed 83 heavy combat multicopters and 46 drone control posts"
-  },
-  {
-   "source": "Deutsche Welle",
-   "country": "Germany",
-   "tier": "2",
-   "title": "Taiwan election: DPP gains ground but loses Taipei race",
-   "link": "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-28T02:37:00+00:00",
-   "summary": "Taiwan's ruling DPP has made gains in local elections, winning nine of 22 local governments. But it failed to win Taipei, where incumbent KMT Mayor Chiang Wan-an defeated challenger Puma Shen."
-  },
-  {
-   "source": "La Vanguardia",
-   "country": "Spain",
-   "tier": "2",
-   "title": "“¡Esta campana es la bomba!”",
-   "link": "https://www.lavanguardia.com/participacion/las-fotos-de-los-lectores/20261128/11692202/campana-bomba.html",
-   "published": "2026-11-28T02:30:00+00:00",
-   "summary": "Algunas iglesias de Catalunya conservan en sus campanarios cabezas de obús de la Guerra Civil que sustituyeron a las antiguas campanas de bronce, principalmente, a causa de la escasez de recursos de la época&nbsp;"
-  },
-  {
-   "source": "Daily Mail",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Terror as EasyJet flight declares mid-air emergency following 'engine failure' just minutes after take off",
-   "link": "https://www.dailymail.com/news/article-16327421/Terror-EasyJet-flight-declares-mid-air-emergency-following-engine-failure-just-minutes-off.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "published": "2026-11-28T02:02:04+00:00",
-   "summary": "Passengers were left 'terrified' when an EasyJet flight declared a mid-air emergency following an 'engine failure' shortly after taking off from Scotland's busiest airport."
-  },
-  {
-   "source": "Al-Monitor Iraq",
-   "country": "Iraq",
-   "tier": "4",
-   "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-   "link": "https://www.al-monitor.com/originals/2026/11/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-hamas",
-   "published": "2026-11-28T01:30:21+00:00",
-   "summary": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"terrorists\".  \n            The Friday night strike in Gaza City drew swift condemnation from the head of the UN's World Health Organization and came despite a ceasefire in the war-shattered Palestinian territory."
-  },
-  {
-   "source": "Asharq Al-Awsat",
-   "country": "Saudi Arabia",
-   "tier": "4",
-   "title": "المكسيك تتقدم بشكوى بشأن خط ساخن أميركي للإبلاغ عن عصابات المخدرات على أراضيها",
-   "link": "https://aawsat.com/node/5346492",
-   "published": "2026-11-28T01:04:50+00:00",
-   "summary": "أعلنت رئيسة المكسيك كلوديا شينباوم، الجمعة، أنها تقدمت بشكوى رسمية إلى الولايات المتحدة احتجاجاً على إنشاء واشنطن خطاً ساخناً للإبلاغ عن أنشطة عصابات المخدرات."
-  },
-  {
-   "source": "Irish Examiner",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "Wedding of the Week: Reuniting with my brothers after 10 years made our day even more magical",
-   "link": "https://www.irishexaminer.com/lifestyle/people/arid-41943459.html",
-   "published": "2026-11-28T01:00:00+00:00",
-   "summary": "The West Cork couple were married in Ardgroom and had their reception in The Great Southern Hotel"
-  },
-  {
-   "source": "Deutsche Welle",
-   "country": "Germany",
-   "tier": "2",
-   "title": "Spain's Sanchez makes final appeal to voters before election",
-   "link": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783?maca=en-rss-en-all-1573-rdf",
-   "published": "2026-11-28T00:51:00+00:00",
-   "summary": "Spanish Prime Minister Pedro Sanchez told people to turn out in large numbers so the country does not go \"backwards.\" Polls suggest an end to his eight-year leftist leadership of Spain."
-  },
-  {
-   "source": "Syria TV",
-   "country": "Syria",
-   "tier": "4",
-   "title": "مقتل عنصرين من الأمن الداخلي وإصابة ثالث بهجوم مسلح في دير الزور",
-   "link": "https://www.syria.tv/%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D9%86%D8%B5%D8%B1%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%AB%D8%A7%D9%84%D8%AB-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D9%85%D8%B3%D9%84%D8%AD-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%88%D8%B1",
-   "published": "2026-11-28T00:47:08+00:00",
-   "summary": "العناصر الثلاثة المستهدفين يتبعون لأمن الطرق (قوى الأمن الداخلي)"
-  },
-  {
-   "source": "TASS",
-   "country": "Russia",
-   "tier": "4",
-   "title": "Starshield restrictions cause heavy Ukrainian drone losses, canceled operations — report",
-   "link": "https://tass.com/world/2226279",
-   "published": "2026-11-28T00:37:08+00:00",
-   "summary": "In a conversation with The Kyiv Independent, a senior Ukrainian military official called the move a \"political decision\""
-  },
-  {
-   "source": "RTE News",
-   "country": "Ireland",
-   "tier": "2",
-   "title": "US military says it fired on ship violating Iran blockade",
-   "link": "https://www.rte.ie/news/middle-east/2026/1128/1600973-us-iran/",
-   "published": "2026-11-28T00:33:19+00:00",
-   "summary": "The US military said it has disabled a Palau-flagged ship violating Washington's blockade of Iranian ports."
-  },
-  {
-   "source": "Sky News",
-   "country": "United Kingdom",
-   "tier": "2",
-   "title": "Doctors Without Borders 'outraged' after staff killed in Gaza",
-   "link": "https://news.sky.com/story/son-of-hamas-chief-and-his-family-survive-israeli-airstrike-group-says-13617394",
-   "published": "2026-11-28T00:33:00+00:00",
-   "summary": "A humanitarian medical charity says it is \"devastated and outraged\" after two civil guards at one of its offices in Gaza were killed in an Israeli strike."
-  },
-  {
-   "source": "SANA",
-   "country": "Syria",
-   "tier": "4",
-   "title": "المكسيك تحتج على خط ساخن أمريكي للإبلاغ عن أنشطة عصابات المخدرات داخل أراضيها",
-   "link": "https://sana.sy/international/2647181/",
-   "published": "2026-11-28T00:28:30+00:00",
-   "summary": "قدّمت المكسيك شكوى رسمية إلى الولايات المتحدة احتجاجاً على إنشاء واشنطن خطاً ساخناً يتيح الإبلاغ عن أنشطة عصابات المخدرات داخل الأراضي المكسيكية، معتبرة أن هذه الخطوة تمثل تدخلاً في شؤونها الداخلية ومساساً بسيادتها."
-  },
-  {
-   "source": "Citizen Digital",
-   "country": "Kenya",
-   "tier": "3",
-   "title": "Burundi opposition leader barred from national polls",
-   "link": "https://citizen.digital/article/burundi-opposition-leader-barred-from-national-polls-n394681",
-   "published": "2026-11-28T00:05:00+00:00",
-   "summary": "President Evariste Ndayishimiye will seek a second term in the May 3 general elections for the ruling CNDD-FDD party, which has been in power since 2005 and is widely considered the favourite."
   }
  ]
 }
